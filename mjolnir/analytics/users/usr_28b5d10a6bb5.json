@@ -1,10 +1,10 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-02T00:36:08Z",
+  "generated_at": "2026-12-03T00:21:47Z",
   "all_time_summary": {
-    "jobs": 49085,
+    "jobs": 49086,
     "completed_jobs": 39225,
-    "failed_jobs": 9860,
+    "failed_jobs": 9861,
     "cpu_hours_allocated": 122753.19,
     "measured_cpu_hours": 15059.516389,
     "avg_cpu_efficiency": 0.790616,
@@ -43,9 +43,9 @@
   },
   "rolling_summaries": {
     "7d": {
-      "jobs": 0,
+      "jobs": 1,
       "completed_jobs": 0,
-      "failed_jobs": 0,
+      "failed_jobs": 1,
       "cpu_hours_allocated": 0.0,
       "measured_cpu_hours": 0.0,
       "avg_cpu_efficiency": null,
@@ -68,9 +68,9 @@
       "leaf_index_components": []
     },
     "30d": {
-      "jobs": 260,
+      "jobs": 261,
       "completed_jobs": 243,
-      "failed_jobs": 17,
+      "failed_jobs": 18,
       "cpu_hours_allocated": 1053.65,
       "measured_cpu_hours": 1939.568333,
       "avg_cpu_efficiency": 1.690329,
@@ -108,9 +108,9 @@
       ]
     },
     "90d": {
-      "jobs": 261,
+      "jobs": 262,
       "completed_jobs": 243,
-      "failed_jobs": 18,
+      "failed_jobs": 19,
       "cpu_hours_allocated": 1055.651111,
       "measured_cpu_hours": 1939.568333,
       "avg_cpu_efficiency": 1.683752,
@@ -148,9 +148,9 @@
       ]
     },
     "180d": {
-      "jobs": 4155,
+      "jobs": 4156,
       "completed_jobs": 4137,
-      "failed_jobs": 18,
+      "failed_jobs": 19,
       "cpu_hours_allocated": 1194.044722,
       "measured_cpu_hours": 2053.068611,
       "avg_cpu_efficiency": 0.678539,
@@ -4508,6 +4508,21 @@
       "measured_cpu_hours": 21.718611111111112,
       "requested_mem_gb_hours": 2400.3333333333335,
       "measured_mem_gb_max_sum": 1.471848487854004
+    },
+    {
+      "report_date": "2026-12-02",
+      "avg_cpu_efficiency": null,
+      "avg_memory_efficiency": null,
+      "estimated_cost_dkk": 0.0,
+      "underutilized_cost_dkk": 0.0,
+      "gpu_hours": 0.0,
+      "jobs": 1,
+      "jobs_with_measured_cpu": 0,
+      "jobs_with_measured_memory": 0,
+      "cpu_hours_allocated": 0.0,
+      "measured_cpu_hours": 0.0,
+      "requested_mem_gb_hours": 0.0,
+      "measured_mem_gb_max_sum": 0.0
     }
   ],
   "recommendations": [],
@@ -4726,8 +4741,8 @@
     "confidence": "medium",
     "measurement_coverage": {
       "jobs_measured": 4152,
-      "jobs_excluded": 3,
-      "jobs_measured_pct": 99.93,
+      "jobs_excluded": 4,
+      "jobs_measured_pct": 99.9,
       "cpu_hours_measured_pct": 100.0,
       "memory_measured_pct": 54.63
     },
