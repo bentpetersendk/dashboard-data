@@ -1,35 +1,11 @@
 {
   "schema_version": "queue-insights-v1",
-  "generated_at": "2026-12-08T00:49:45Z",
+  "generated_at": "2026-12-09T01:47:59Z",
   "expected_refresh_seconds": 86400,
   "warning_after_intervals": 2,
   "critical_after_intervals": 3,
   "data_window_days": 90,
   "series": [
-    {
-      "report_date": "2026-09-09",
-      "partition_name": "cpuqueue",
-      "jobs": 4870,
-      "jobs_with_wait_time": 4866,
-      "avg_wait_seconds": 19003.90875462392,
-      "median_wait_seconds": 376.0,
-      "p90_wait_seconds": 81676.0,
-      "p99_wait_seconds": 178817.0,
-      "max_wait_seconds": 637815.0,
-      "avg_runtime_seconds": 3324.5022587268995
-    },
-    {
-      "report_date": "2026-09-09",
-      "partition_name": "gpuqueue",
-      "jobs": 28,
-      "jobs_with_wait_time": 28,
-      "avg_wait_seconds": 70403.60714285714,
-      "median_wait_seconds": 55835.0,
-      "p90_wait_seconds": 112747.0,
-      "p99_wait_seconds": 117565.0,
-      "max_wait_seconds": 117565.0,
-      "avg_runtime_seconds": 1067.0714285714287
-    },
     {
       "report_date": "2026-09-10",
       "partition_name": "cpuqueue",
@@ -2313,78 +2289,114 @@
     {
       "report_date": "2026-12-07",
       "partition_name": "cpuqueue",
-      "jobs": 27257,
-      "jobs_with_wait_time": 26916,
-      "avg_wait_seconds": 2851.4963961955714,
+      "jobs": 26674,
+      "jobs_with_wait_time": 26673,
+      "avg_wait_seconds": 2441.2859445881604,
       "median_wait_seconds": 30.0,
-      "p90_wait_seconds": 3325.0,
-      "p99_wait_seconds": 8726.0,
-      "max_wait_seconds": 1570772.0,
-      "avg_runtime_seconds": 1213.0897384158197
+      "p90_wait_seconds": 3172.0,
+      "p99_wait_seconds": 7947.0,
+      "max_wait_seconds": 1494796.0,
+      "avg_runtime_seconds": 866.1325635450252
     },
     {
       "report_date": "2026-12-07",
       "partition_name": "gpuqueue",
-      "jobs": 100,
-      "jobs_with_wait_time": 51,
-      "avg_wait_seconds": 22811.176470588234,
-      "median_wait_seconds": 23746.0,
-      "p90_wait_seconds": 28963.0,
+      "jobs": 50,
+      "jobs_with_wait_time": 50,
+      "avg_wait_seconds": 22906.84,
+      "median_wait_seconds": 23968.0,
+      "p90_wait_seconds": 29002.0,
       "p99_wait_seconds": 31088.0,
       "max_wait_seconds": 31088.0,
-      "avg_runtime_seconds": 1944.08
+      "avg_runtime_seconds": 3874.56
     },
     {
       "report_date": "2026-12-08",
       "partition_name": "cpuqueue",
-      "jobs": 186,
-      "jobs_with_wait_time": 186,
-      "avg_wait_seconds": 4685.467741935484,
-      "median_wait_seconds": 7500.0,
-      "p90_wait_seconds": 8587.0,
-      "p99_wait_seconds": 9045.0,
-      "max_wait_seconds": 9065.0,
-      "avg_runtime_seconds": 2172.3172043010754
+      "jobs": 25796,
+      "jobs_with_wait_time": 25677,
+      "avg_wait_seconds": 2097.91167192429,
+      "median_wait_seconds": 30.0,
+      "p90_wait_seconds": 4828.0,
+      "p99_wait_seconds": 16129.0,
+      "max_wait_seconds": 1570772.0,
+      "avg_runtime_seconds": 1336.5598542409675
+    },
+    {
+      "report_date": "2026-12-08",
+      "partition_name": "filetransfer",
+      "jobs": 11,
+      "jobs_with_wait_time": 11,
+      "avg_wait_seconds": 3552.818181818182,
+      "median_wait_seconds": 1052.0,
+      "p90_wait_seconds": 12052.0,
+      "p99_wait_seconds": 13332.0,
+      "max_wait_seconds": 13332.0,
+      "avg_runtime_seconds": 4501.545454545455
     },
     {
       "report_date": "2026-12-08",
       "partition_name": "gpuqueue",
-      "jobs": 2,
-      "jobs_with_wait_time": 2,
-      "avg_wait_seconds": 17413.5,
-      "median_wait_seconds": 20881.0,
-      "p90_wait_seconds": 20881.0,
-      "p99_wait_seconds": 20881.0,
-      "max_wait_seconds": 20881.0,
-      "avg_runtime_seconds": 6626.5
+      "jobs": 541,
+      "jobs_with_wait_time": 256,
+      "avg_wait_seconds": 40155.08984375,
+      "median_wait_seconds": 40724.0,
+      "p90_wait_seconds": 54013.0,
+      "p99_wait_seconds": 55988.0,
+      "max_wait_seconds": 56261.0,
+      "avg_runtime_seconds": 1328.4898336414049
+    },
+    {
+      "report_date": "2026-12-09",
+      "partition_name": "cpuqueue",
+      "jobs": 233,
+      "jobs_with_wait_time": 233,
+      "avg_wait_seconds": 2129.3261802575107,
+      "median_wait_seconds": 20.0,
+      "p90_wait_seconds": 28.0,
+      "p99_wait_seconds": 11233.0,
+      "max_wait_seconds": 448065.0,
+      "avg_runtime_seconds": 1203.266094420601
+    },
+    {
+      "report_date": "2026-12-09",
+      "partition_name": "gpuqueue",
+      "jobs": 17,
+      "jobs_with_wait_time": 17,
+      "avg_wait_seconds": 52328.117647058825,
+      "median_wait_seconds": 52581.0,
+      "p90_wait_seconds": 53301.0,
+      "p99_wait_seconds": 53871.0,
+      "max_wait_seconds": 53871.0,
+      "avg_runtime_seconds": 2622.176470588235
     }
   ],
-  "histogram_date": "2026-12-08",
+  "histogram_date": "2026-12-09",
   "wait_time_histogram": [
     {
       "partition_name": "cpuqueue",
       "bucket": "0-5m",
-      "jobs": 73
+      "jobs": 227
+    },
+    {
+      "partition_name": "cpuqueue",
+      "bucket": "1d-7d",
+      "jobs": 1
     },
     {
       "partition_name": "cpuqueue",
       "bucket": "2h-1d",
-      "jobs": 101
+      "jobs": 4
     },
     {
       "partition_name": "cpuqueue",
       "bucket": "30m-2h",
-      "jobs": 9
-    },
-    {
-      "partition_name": "cpuqueue",
-      "bucket": "5-30m",
-      "jobs": 3
+      "jobs": 1
     },
     {
       "partition_name": "gpuqueue",
       "bucket": "2h-1d",
-      "jobs": 2
+      "jobs": 17
     }
   ],
   "wait_time_by_size": [
@@ -2392,65 +2404,73 @@
       "partition_name": "cpuqueue",
       "bucket_type": "cpu",
       "bucket": "1-4",
-      "jobs": 64,
-      "avg_wait_seconds": 25.578125,
-      "median_wait_seconds": 19.0
+      "jobs": 179,
+      "avg_wait_seconds": 18.592178770949722,
+      "median_wait_seconds": 20.0
     },
     {
       "partition_name": "cpuqueue",
       "bucket_type": "cpu",
       "bucket": "5-16",
-      "jobs": 122,
-      "avg_wait_seconds": 7130.0,
-      "median_wait_seconds": 7982.0
+      "jobs": 54,
+      "avg_wait_seconds": 9126.018518518518,
+      "median_wait_seconds": 22.0
     },
     {
       "partition_name": "cpuqueue",
       "bucket_type": "memory",
       "bucket": "128GB+",
-      "jobs": 2,
-      "avg_wait_seconds": 8184.0,
-      "median_wait_seconds": 8351.0
+      "jobs": 1,
+      "avg_wait_seconds": 448065.0,
+      "median_wait_seconds": 448065.0
     },
     {
       "partition_name": "cpuqueue",
       "bucket_type": "memory",
       "bucket": "32-128GB",
-      "jobs": 3,
-      "avg_wait_seconds": 3602.6666666666665,
-      "median_wait_seconds": 2055.0
+      "jobs": 4,
+      "avg_wait_seconds": 22.75,
+      "median_wait_seconds": 23.0
     },
     {
       "partition_name": "cpuqueue",
       "bucket_type": "memory",
       "bucket": "8-32GB",
-      "jobs": 76,
-      "avg_wait_seconds": 4602.855263157895,
-      "median_wait_seconds": 7645.0
+      "jobs": 60,
+      "avg_wait_seconds": 712.75,
+      "median_wait_seconds": 20.0
     },
     {
       "partition_name": "cpuqueue",
       "bucket_type": "memory",
       "bucket": "<8GB",
-      "jobs": 105,
-      "avg_wait_seconds": 4709.561904761905,
-      "median_wait_seconds": 7249.0
+      "jobs": 168,
+      "avg_wait_seconds": 31.023809523809526,
+      "median_wait_seconds": 21.0
     },
     {
       "partition_name": "gpuqueue",
       "bucket_type": "cpu",
       "bucket": "5-16",
-      "jobs": 2,
-      "avg_wait_seconds": 17413.5,
-      "median_wait_seconds": 20881.0
+      "jobs": 17,
+      "avg_wait_seconds": 52328.117647058825,
+      "median_wait_seconds": 52581.0
     },
     {
       "partition_name": "gpuqueue",
       "bucket_type": "memory",
       "bucket": "32-128GB",
-      "jobs": 2,
-      "avg_wait_seconds": 17413.5,
-      "median_wait_seconds": 20881.0
+      "jobs": 16,
+      "avg_wait_seconds": 52327.25,
+      "median_wait_seconds": 52581.0
+    },
+    {
+      "partition_name": "gpuqueue",
+      "bucket_type": "memory",
+      "bucket": "8-32GB",
+      "jobs": 1,
+      "avg_wait_seconds": 52342.0,
+      "median_wait_seconds": 52342.0
     }
   ]
 }
