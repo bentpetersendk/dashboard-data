@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-09T01:51:04Z",
+  "generated_at": "2026-12-10T00:57:38Z",
   "all_time_summary": {
     "jobs": 6846,
     "completed_jobs": 5991,
@@ -43,44 +43,29 @@
   },
   "rolling_summaries": {
     "7d": {
-      "jobs": 2,
-      "completed_jobs": 2,
+      "jobs": 0,
+      "completed_jobs": 0,
       "failed_jobs": 0,
-      "cpu_hours_allocated": 0.008056,
+      "cpu_hours_allocated": 0.0,
       "measured_cpu_hours": 0.0,
-      "avg_cpu_efficiency": 0.0,
-      "jobs_with_measured_cpu": 2,
-      "requested_mem_gb_hours": 0.120833,
-      "measured_mem_gb_max_sum": 0.001727,
-      "avg_memory_efficiency": 5.8e-05,
-      "jobs_with_measured_memory": 2,
-      "estimated_cost_dkk": 0.001964,
-      "underutilized_cost_dkk": 0.001963,
+      "avg_cpu_efficiency": null,
+      "jobs_with_measured_cpu": 0,
+      "requested_mem_gb_hours": 0.0,
+      "measured_mem_gb_max_sum": 0.0,
+      "avg_memory_efficiency": null,
+      "jobs_with_measured_memory": 0,
+      "estimated_cost_dkk": 0.0,
+      "underutilized_cost_dkk": 0.0,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 0.000524,
-      "mem_cost_dkk": 0.001964,
+      "cpu_cost_dkk": 0.0,
+      "mem_cost_dkk": 0.0,
       "gpu_cost_dkk": 0.0,
-      "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 0.001964,
-      "cost_bearer_efficiency": 5.8e-05,
-      "cost_bearer_waste_dkk": 0.001963,
-      "leaf_index": 0,
-      "leaf_index_components": [
-        {
-          "id": "cpu",
-          "label": "CPU efficiency",
-          "value": 0.0,
-          "weight": 0.6,
-          "contribution": 0.0
-        },
-        {
-          "id": "memory",
-          "label": "Memory efficiency",
-          "value": 0.0001,
-          "weight": 0.4,
-          "contribution": 0.0
-        }
-      ]
+      "cost_bearer": "cpu",
+      "cost_bearer_cost_dkk": 0.0,
+      "cost_bearer_efficiency": null,
+      "cost_bearer_waste_dkk": 0.0,
+      "leaf_index": null,
+      "leaf_index_components": []
     },
     "30d": {
       "jobs": 125,
@@ -839,7 +824,7 @@
       "cpu_hours_measured_pct": 81.47,
       "memory_measured_pct": 9.36
     },
-    "percentile": 34.2
+    "percentile": 32.2
   },
   "public_user_id": "usr_55b4365f45fa",
   "display_pseudonym": "Obsidian Nova"
