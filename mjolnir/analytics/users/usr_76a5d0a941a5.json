@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-14T02:28:32Z",
+  "generated_at": "2026-12-18T00:17:45Z",
   "all_time_summary": {
     "jobs": 282,
     "completed_jobs": 201,
@@ -43,44 +43,29 @@
   },
   "rolling_summaries": {
     "7d": {
-      "jobs": 123,
-      "completed_jobs": 104,
-      "failed_jobs": 19,
-      "cpu_hours_allocated": 206.358889,
-      "measured_cpu_hours": 93.809444,
-      "avg_cpu_efficiency": 0.264031,
-      "jobs_with_measured_cpu": 123,
-      "requested_mem_gb_hours": 879.476927,
-      "measured_mem_gb_max_sum": 7.362638,
-      "avg_memory_efficiency": 0.005159,
-      "jobs_with_measured_memory": 123,
-      "estimated_cost_dkk": 18.236028,
-      "underutilized_cost_dkk": 17.345225,
+      "jobs": 0,
+      "completed_jobs": 0,
+      "failed_jobs": 0,
+      "cpu_hours_allocated": 0.0,
+      "measured_cpu_hours": 0.0,
+      "avg_cpu_efficiency": null,
+      "jobs_with_measured_cpu": 0,
+      "requested_mem_gb_hours": 0.0,
+      "measured_mem_gb_max_sum": 0.0,
+      "avg_memory_efficiency": null,
+      "jobs_with_measured_memory": 0,
+      "estimated_cost_dkk": 0.0,
+      "underutilized_cost_dkk": 0.0,
       "gpu_hours": 0.0,
-      "cpu_cost_dkk": 13.413328,
-      "mem_cost_dkk": 14.2915,
+      "cpu_cost_dkk": 0.0,
+      "mem_cost_dkk": 0.0,
       "gpu_cost_dkk": 0.0,
-      "cost_bearer": "memory",
-      "cost_bearer_cost_dkk": 14.2915,
-      "cost_bearer_efficiency": 0.005159,
-      "cost_bearer_waste_dkk": 17.345225,
-      "leaf_index": 16,
-      "leaf_index_components": [
-        {
-          "id": "cpu",
-          "label": "CPU efficiency",
-          "value": 0.264,
-          "weight": 0.6,
-          "contribution": 0.1584
-        },
-        {
-          "id": "memory",
-          "label": "Memory efficiency",
-          "value": 0.0052,
-          "weight": 0.4,
-          "contribution": 0.0021
-        }
-      ]
+      "cost_bearer": "cpu",
+      "cost_bearer_cost_dkk": 0.0,
+      "cost_bearer_efficiency": null,
+      "cost_bearer_waste_dkk": 0.0,
+      "leaf_index": null,
+      "leaf_index_components": []
     },
     "30d": {
       "jobs": 282,
@@ -554,7 +539,7 @@
       "cpu_hours_measured_pct": 51.16,
       "memory_measured_pct": 1.03
     },
-    "percentile": 36.2
+    "percentile": 36.1
   },
   "public_user_id": "usr_76a5d0a941a5",
   "display_pseudonym": "Maroon Ridge"
