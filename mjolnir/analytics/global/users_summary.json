@@ -1,6 +1,6 @@
 {
   "schema_version": "analytics-v1",
-  "generated_at": "2026-12-20T00:17:29Z",
+  "generated_at": "2026-12-21T00:17:09Z",
   "user_count": 356,
   "users": [
     {
@@ -80,7 +80,7 @@
       "percentile_cpu": 27.9,
       "percentile_efficiency": 25.1,
       "percentile_cpu_180d": 24.5,
-      "percentile_memory_180d": 44.1,
+      "percentile_memory_180d": 44.7,
       "trends_30d": []
     },
     {
@@ -147,7 +147,7 @@
           "cpu_hours_measured_pct": 20.12,
           "memory_measured_pct": 100.0
         },
-        "percentile": 82.7
+        "percentile": 84.0
       },
       "average_queue_wait_seconds": 0.8,
       "median_queue_wait_seconds": 0.0,
@@ -327,7 +327,7 @@
           "cpu_hours_measured_pct": 47.17,
           "memory_measured_pct": 1.01
         },
-        "percentile": 36.5
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 947.5,
       "median_queue_wait_seconds": 9.5,
@@ -337,10 +337,10 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 43.8,
+      "percentile_cpu": 43.4,
       "percentile_efficiency": 30.4,
-      "percentile_cpu_180d": 46.5,
-      "percentile_memory_180d": 10.5,
+      "percentile_cpu_180d": 47.1,
+      "percentile_memory_180d": 11.2,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -543,8 +543,8 @@
       "recommendation_count": 2,
       "favorite_partition": "gpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 13.3,
-      "percentile_efficiency": 8.8,
+      "percentile_cpu": 13.7,
+      "percentile_efficiency": 9.3,
       "percentile_cpu_180d": 11.6,
       "percentile_memory_180d": 22.4,
       "trends_30d": [
@@ -681,7 +681,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 71.7,
-      "percentile_efficiency": 61.7,
+      "percentile_efficiency": 61.2,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -795,8 +795,8 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 14.2,
-      "percentile_efficiency": 10.6,
+      "percentile_cpu": 14.6,
+      "percentile_efficiency": 11.0,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -865,7 +865,7 @@
           "cpu_hours_measured_pct": 35.04,
           "memory_measured_pct": 4.66
         },
-        "percentile": 71.8
+        "percentile": 72.4
       },
       "average_queue_wait_seconds": 6761.5,
       "median_queue_wait_seconds": 912.0,
@@ -876,16 +876,10 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 65.5,
-      "percentile_efficiency": 67.4,
+      "percentile_efficiency": 67.8,
       "percentile_cpu_180d": 66.5,
       "percentile_memory_180d": 77.6,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.2808,
-          "m": 0.53,
-          "k": 15.09
-        },
         {
           "d": "2026-11-21",
           "c": 0.2458,
@@ -1288,7 +1282,7 @@
           "cpu_hours_measured_pct": 18.36,
           "memory_measured_pct": 33.24
         },
-        "percentile": 36.5
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 38.3,
       "median_queue_wait_seconds": 0.0,
@@ -1300,8 +1294,8 @@
       "favorite_software": null,
       "percentile_cpu": 38.9,
       "percentile_efficiency": 35.7,
-      "percentile_cpu_180d": 41.9,
-      "percentile_memory_180d": 41.4,
+      "percentile_cpu_180d": 41.3,
+      "percentile_memory_180d": 42.1,
       "trends_30d": []
     },
     {
@@ -1320,9 +1314,9 @@
       "cpu_efficiency": 0.206753,
       "memory_efficiency": 0.041102,
       "overall_efficiency": 0.123927,
-      "cpu_efficiency_180d": 0.17265,
-      "memory_efficiency_180d": 0.031442,
-      "overall_efficiency_180d": 0.102046,
+      "cpu_efficiency_180d": 0.171565,
+      "memory_efficiency_180d": 0.030646,
+      "overall_efficiency_180d": 0.101106,
       "leaf_index": 14,
       "leaf_index_components": [
         {
@@ -1348,27 +1342,27 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1727,
+            "value": 0.1716,
             "weight": 0.6,
-            "contribution": 0.1036
+            "contribution": 0.1029
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0314,
+            "value": 0.0306,
             "weight": 0.4,
-            "contribution": 0.0126
+            "contribution": 0.0123
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 15174,
+          "jobs_measured": 15152,
           "jobs_excluded": 82,
           "jobs_measured_pct": 99.46,
-          "cpu_hours_measured_pct": 30.07,
-          "memory_measured_pct": 17.0
+          "cpu_hours_measured_pct": 29.66,
+          "memory_measured_pct": 16.62
         },
-        "percentile": 47.4
+        "percentile": 48.1
       },
       "average_queue_wait_seconds": 13211.4,
       "median_queue_wait_seconds": 17.0,
@@ -1380,7 +1374,7 @@
       "favorite_software": null,
       "percentile_cpu": 56.6,
       "percentile_efficiency": 45.8,
-      "percentile_cpu_180d": 51.0,
+      "percentile_cpu_180d": 50.3,
       "percentile_memory_180d": 34.9,
       "trends_30d": [
         {
@@ -1692,7 +1686,7 @@
           "cpu_hours_measured_pct": 15.67,
           "memory_measured_pct": 27.54
         },
-        "percentile": 36.5
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 17.2,
       "median_queue_wait_seconds": 0.0,
@@ -1704,8 +1698,8 @@
       "favorite_software": null,
       "percentile_cpu": 36.7,
       "percentile_efficiency": 34.4,
-      "percentile_cpu_180d": 38.7,
-      "percentile_memory_180d": 44.7,
+      "percentile_cpu_180d": 38.1,
+      "percentile_memory_180d": 45.4,
       "trends_30d": []
     },
     {
@@ -1792,36 +1786,36 @@
       "public_user_id": "usr_2eaa30388845",
       "display_pseudonym": "Blue Crane",
       "is_benchmark": false,
-      "total_jobs": 33268,
-      "completed_jobs": 20544,
-      "failed_jobs": 12724,
-      "cpu_hours": 213689.178,
-      "memory_gb_hours": 4933832.533,
+      "total_jobs": 45906,
+      "completed_jobs": 26586,
+      "failed_jobs": 19320,
+      "cpu_hours": 213753.181,
+      "memory_gb_hours": 4934436.256,
       "gpu_hours": 72.238,
-      "walltime_hours": 21725.667,
-      "estimated_cost_dkk": 81195.67,
-      "underutilized_cost_dkk": 12005.47,
-      "cpu_efficiency": 0.045679,
-      "memory_efficiency": 0.01497,
-      "overall_efficiency": 0.030324,
-      "cpu_efficiency_180d": 0.017094,
-      "memory_efficiency_180d": 0.008008,
-      "overall_efficiency_180d": 0.012551,
-      "leaf_index": 3,
+      "walltime_hours": 21751.977,
+      "estimated_cost_dkk": 81205.48,
+      "underutilized_cost_dkk": 12014.23,
+      "cpu_efficiency": 0.03086,
+      "memory_efficiency": 0.009746,
+      "overall_efficiency": 0.020303,
+      "cpu_efficiency_180d": 0.011272,
+      "memory_efficiency_180d": 0.005097,
+      "overall_efficiency_180d": 0.008185,
+      "leaf_index": 2,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.0457,
+          "value": 0.0309,
           "weight": 0.6,
-          "contribution": 0.0274
+          "contribution": 0.0185
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.015,
+          "value": 0.0097,
           "weight": 0.4,
-          "contribution": 0.006
+          "contribution": 0.0039
         }
       ],
       "leaf": {
@@ -1832,40 +1826,40 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.0171,
+            "value": 0.0113,
             "weight": 0.6,
-            "contribution": 0.0103
+            "contribution": 0.0068
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.008,
+            "value": 0.0051,
             "weight": 0.4,
-            "contribution": 0.0032
+            "contribution": 0.002
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 23456,
-          "jobs_excluded": 4318,
-          "jobs_measured_pct": 84.45,
-          "cpu_hours_measured_pct": 50.01,
-          "memory_measured_pct": 8.5
+          "jobs_measured": 35568,
+          "jobs_excluded": 4832,
+          "jobs_measured_pct": 88.04,
+          "cpu_hours_measured_pct": 50.0,
+          "memory_measured_pct": 8.49
         },
         "percentile": 6.4
       },
-      "average_queue_wait_seconds": 1993.5,
-      "median_queue_wait_seconds": 801.0,
-      "last_active": "2026-12-19",
-      "active_days": 371,
+      "average_queue_wait_seconds": 1495.4,
+      "median_queue_wait_seconds": 358.0,
+      "last_active": "2026-12-20",
+      "active_days": 372,
       "software_count": 0,
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 16.4,
-      "percentile_efficiency": 13.2,
+      "percentile_cpu": 11.9,
+      "percentile_efficiency": 8.4,
       "percentile_cpu_180d": 5.8,
-      "percentile_memory_180d": 17.1,
+      "percentile_memory_180d": 10.5,
       "trends_30d": [
         {
           "d": "2026-11-25",
@@ -1914,6 +1908,12 @@
           "c": 0.1904,
           "m": 0.4396,
           "k": 5.57
+        },
+        {
+          "d": "2026-12-20",
+          "c": 0.0002,
+          "m": 0.0002,
+          "k": 9.81
         }
       ]
     },
@@ -1981,7 +1981,7 @@
           "cpu_hours_measured_pct": 30.03,
           "memory_measured_pct": 22.56
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 4.0,
       "median_queue_wait_seconds": 0.0,
@@ -1994,7 +1994,7 @@
       "percentile_cpu": 48.2,
       "percentile_efficiency": 37.4,
       "percentile_cpu_180d": 52.3,
-      "percentile_memory_180d": 28.9,
+      "percentile_memory_180d": 29.6,
       "trends_30d": []
     },
     {
@@ -2126,12 +2126,6 @@
       "percentile_cpu_180d": 9.7,
       "percentile_memory_180d": 92.1,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.1119,
-          "m": 0.189,
-          "k": 1.05
-        },
         {
           "d": "2026-11-23",
           "c": 0.1217,
@@ -2277,7 +2271,7 @@
       "percentile_cpu": 46.9,
       "percentile_efficiency": 52.9,
       "percentile_cpu_180d": 49.7,
-      "percentile_memory_180d": 69.7,
+      "percentile_memory_180d": 69.1,
       "trends_30d": []
     },
     {
@@ -2471,7 +2465,7 @@
       "favorite_software": null,
       "percentile_cpu": 88.1,
       "percentile_efficiency": 79.3,
-      "percentile_cpu_180d": 87.1,
+      "percentile_cpu_180d": 88.4,
       "percentile_memory_180d": 48.7,
       "trends_30d": [
         {
@@ -2928,36 +2922,36 @@
       "public_user_id": "usr_c0f037d9d593",
       "display_pseudonym": "Silver Crane",
       "is_benchmark": false,
-      "total_jobs": 19179,
-      "completed_jobs": 15804,
-      "failed_jobs": 3375,
-      "cpu_hours": 171678.943,
-      "memory_gb_hours": 1352291.986,
+      "total_jobs": 19211,
+      "completed_jobs": 15835,
+      "failed_jobs": 3376,
+      "cpu_hours": 171702.221,
+      "memory_gb_hours": 1352433.324,
       "gpu_hours": 0.0,
-      "walltime_hours": 15702.98,
-      "estimated_cost_dkk": 22118.29,
-      "underutilized_cost_dkk": 19790.82,
-      "cpu_efficiency": 0.270807,
-      "memory_efficiency": 0.133703,
-      "overall_efficiency": 0.202255,
-      "cpu_efficiency_180d": 0.271804,
-      "memory_efficiency_180d": 0.145375,
-      "overall_efficiency_180d": 0.208589,
+      "walltime_hours": 15712.658,
+      "estimated_cost_dkk": 22121.26,
+      "underutilized_cost_dkk": 19792.45,
+      "cpu_efficiency": 0.271428,
+      "memory_efficiency": 0.134023,
+      "overall_efficiency": 0.202726,
+      "cpu_efficiency_180d": 0.272415,
+      "memory_efficiency_180d": 0.145781,
+      "overall_efficiency_180d": 0.209098,
       "leaf_index": 22,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.2708,
+          "value": 0.2714,
           "weight": 0.6,
-          "contribution": 0.1625
+          "contribution": 0.1629
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.1337,
+          "value": 0.134,
           "weight": 0.4,
-          "contribution": 0.0535
+          "contribution": 0.0536
         }
       ],
       "leaf": {
@@ -2968,30 +2962,30 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.2718,
+            "value": 0.2724,
             "weight": 0.6,
-            "contribution": 0.1631
+            "contribution": 0.1634
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1454,
+            "value": 0.1458,
             "weight": 0.4,
-            "contribution": 0.0581
+            "contribution": 0.0583
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 16321,
-          "jobs_excluded": 133,
-          "jobs_measured_pct": 99.19,
-          "cpu_hours_measured_pct": 49.34,
-          "memory_measured_pct": 3.77
+          "jobs_measured": 16301,
+          "jobs_excluded": 130,
+          "jobs_measured_pct": 99.21,
+          "cpu_hours_measured_pct": 50.46,
+          "memory_measured_pct": 3.9
         },
         "percentile": 69.9
       },
-      "average_queue_wait_seconds": 2498.1,
-      "median_queue_wait_seconds": 191.0,
+      "average_queue_wait_seconds": 2494.0,
+      "median_queue_wait_seconds": 189.0,
       "last_active": "2026-12-20",
       "active_days": 169,
       "software_count": 0,
@@ -2999,16 +2993,10 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 66.4,
-      "percentile_efficiency": 64.8,
-      "percentile_cpu_180d": 67.7,
+      "percentile_efficiency": 65.2,
+      "percentile_cpu_180d": 67.1,
       "percentile_memory_180d": 75.7,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.0594,
-          "m": 0.0881,
-          "k": 39.25
-        },
         {
           "d": "2026-11-23",
           "c": 0.0944,
@@ -3149,15 +3137,15 @@
         },
         {
           "d": "2026-12-19",
-          "c": 0.2941,
+          "c": 0.2982,
           "m": 0.119,
-          "k": 99.38
+          "k": 98.96
         },
         {
           "d": "2026-12-20",
-          "c": 0.5448,
-          "m": 0.4583,
-          "k": 0.36
+          "c": 0.5938,
+          "m": 0.32,
+          "k": 3.75
         }
       ]
     },
@@ -3223,7 +3211,7 @@
       "favorite_software": null,
       "percentile_cpu": 89.4,
       "percentile_efficiency": 96.9,
-      "percentile_cpu_180d": 87.7,
+      "percentile_cpu_180d": 89.0,
       "percentile_memory_180d": null,
       "trends_30d": []
     },
@@ -3351,8 +3339,8 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 77.9,
-      "percentile_efficiency": 64.3,
+      "percentile_cpu": 78.3,
+      "percentile_efficiency": 64.8,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -4063,10 +4051,10 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 67.3,
+      "percentile_cpu": 66.8,
       "percentile_efficiency": 60.8,
-      "percentile_cpu_180d": 69.7,
-      "percentile_memory_180d": 52.0,
+      "percentile_cpu_180d": 68.4,
+      "percentile_memory_180d": 52.6,
       "trends_30d": []
     },
     {
@@ -4263,7 +4251,7 @@
           "cpu_hours_measured_pct": 84.76,
           "memory_measured_pct": 6.63
         },
-        "percentile": 47.4
+        "percentile": 48.1
       },
       "average_queue_wait_seconds": 27011.2,
       "median_queue_wait_seconds": 107.0,
@@ -4276,7 +4264,7 @@
       "percentile_cpu": 51.3,
       "percentile_efficiency": 40.5,
       "percentile_cpu_180d": 58.1,
-      "percentile_memory_180d": 30.3,
+      "percentile_memory_180d": 30.9,
       "trends_30d": [
         {
           "d": "2026-11-23",
@@ -4589,11 +4577,11 @@
           "cpu_hours_measured_pct": 3.09,
           "memory_measured_pct": 15.64
         },
-        "percentile": 85.3
+        "percentile": 85.9
       },
       "average_queue_wait_seconds": 2.9,
       "median_queue_wait_seconds": 0.0,
-      "last_active": "2026-12-19",
+      "last_active": "2026-12-20",
       "active_days": 7,
       "software_count": 0,
       "recommendation_count": 0,
@@ -4605,7 +4593,7 @@
       "percentile_memory_180d": 96.7,
       "trends_30d": [
         {
-          "d": "2026-12-19",
+          "d": "2026-12-20",
           "c": null,
           "m": null,
           "k": 0.0
@@ -4676,7 +4664,7 @@
           "cpu_hours_measured_pct": 14.54,
           "memory_measured_pct": 9.32
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 8140.0,
       "median_queue_wait_seconds": 4749.0,
@@ -4689,7 +4677,7 @@
       "percentile_cpu": 45.6,
       "percentile_efficiency": 52.4,
       "percentile_cpu_180d": 40.0,
-      "percentile_memory_180d": 55.3,
+      "percentile_memory_180d": 55.9,
       "trends_30d": []
     },
     {
@@ -4871,7 +4859,7 @@
           "cpu_hours_measured_pct": 12.38,
           "memory_measured_pct": 25.27
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 26.7,
       "median_queue_wait_seconds": 0.0,
@@ -4881,10 +4869,10 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 42.5,
+      "percentile_cpu": 42.0,
       "percentile_efficiency": 39.6,
-      "percentile_cpu_180d": 45.2,
-      "percentile_memory_180d": 46.7,
+      "percentile_cpu_180d": 45.8,
+      "percentile_memory_180d": 47.4,
       "trends_30d": []
     },
     {
@@ -4962,7 +4950,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 17.7,
-      "percentile_efficiency": 9.7,
+      "percentile_efficiency": 10.1,
       "percentile_cpu_180d": 14.2,
       "percentile_memory_180d": 5.3,
       "trends_30d": [
@@ -5116,14 +5104,8 @@
       "percentile_cpu": 49.6,
       "percentile_efficiency": 43.6,
       "percentile_cpu_180d": 34.2,
-      "percentile_memory_180d": 42.8,
+      "percentile_memory_180d": 43.4,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.2346,
-          "m": 0.1672,
-          "k": 269.83
-        },
         {
           "d": "2026-11-22",
           "c": 0.2356,
@@ -5345,7 +5327,7 @@
       "favorite_software": null,
       "percentile_cpu": 96.5,
       "percentile_efficiency": 96.5,
-      "percentile_cpu_180d": 88.4,
+      "percentile_cpu_180d": 89.7,
       "percentile_memory_180d": 88.2,
       "trends_30d": [
         {
@@ -5396,9 +5378,9 @@
       "cpu_efficiency": 0.24637,
       "memory_efficiency": 0.014311,
       "overall_efficiency": 0.13034,
-      "cpu_efficiency_180d": 0.281218,
-      "memory_efficiency_180d": 0.008873,
-      "overall_efficiency_180d": 0.145046,
+      "cpu_efficiency_180d": 0.281123,
+      "memory_efficiency_180d": 0.008751,
+      "overall_efficiency_180d": 0.144937,
       "leaf_index": 15,
       "leaf_index_components": [
         {
@@ -5424,25 +5406,25 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.2812,
+            "value": 0.2811,
             "weight": 0.6,
             "contribution": 0.1687
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0089,
+            "value": 0.0088,
             "weight": 0.4,
             "contribution": 0.0035
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 135741,
+          "jobs_measured": 135715,
           "jobs_excluded": 238,
           "jobs_measured_pct": 99.82,
-          "cpu_hours_measured_pct": 61.56,
-          "memory_measured_pct": 17.37
+          "cpu_hours_measured_pct": 61.49,
+          "memory_measured_pct": 17.32
         },
         "percentile": 60.9
       },
@@ -5455,9 +5437,9 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 64.6,
-      "percentile_efficiency": 49.8,
-      "percentile_cpu_180d": 70.3,
-      "percentile_memory_180d": 21.1,
+      "percentile_efficiency": 49.3,
+      "percentile_cpu_180d": 69.0,
+      "percentile_memory_180d": 19.7,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -6257,7 +6239,7 @@
       "percentile_cpu": 41.2,
       "percentile_efficiency": 33.9,
       "percentile_cpu_180d": 34.8,
-      "percentile_memory_180d": 26.3,
+      "percentile_memory_180d": 27.0,
       "trends_30d": []
     },
     {
@@ -6336,7 +6318,7 @@
       "favorite_software": null,
       "percentile_cpu": 90.3,
       "percentile_efficiency": 90.7,
-      "percentile_cpu_180d": 90.3,
+      "percentile_cpu_180d": 91.0,
       "percentile_memory_180d": 86.2,
       "trends_30d": []
     },
@@ -6701,7 +6683,7 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 68.1,
+      "percentile_cpu": 67.7,
       "percentile_efficiency": 57.3,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
@@ -6881,9 +6863,9 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 78.3,
+      "percentile_cpu": 78.8,
       "percentile_efficiency": 88.5,
-      "percentile_cpu_180d": 84.5,
+      "percentile_cpu_180d": 85.2,
       "percentile_memory_180d": 95.4,
       "trends_30d": [
         {
@@ -6916,9 +6898,9 @@
       "cpu_efficiency": 0.032599,
       "memory_efficiency": 0.025571,
       "overall_efficiency": 0.029085,
-      "cpu_efficiency_180d": 0.403059,
-      "memory_efficiency_180d": 0.374911,
-      "overall_efficiency_180d": 0.388985,
+      "cpu_efficiency_180d": 0.401646,
+      "memory_efficiency_180d": 0.374528,
+      "overall_efficiency_180d": 0.388087,
       "leaf_index": 3,
       "leaf_index_components": [
         {
@@ -6944,25 +6926,25 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.4031,
+            "value": 0.4016,
             "weight": 0.6,
-            "contribution": 0.2418
+            "contribution": 0.241
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.3749,
+            "value": 0.3745,
             "weight": 0.4,
-            "contribution": 0.15
+            "contribution": 0.1498
           }
         ],
         "confidence": "medium",
         "measurement_coverage": {
-          "jobs_measured": 14792,
+          "jobs_measured": 14599,
           "jobs_excluded": 265,
-          "jobs_measured_pct": 98.24,
-          "cpu_hours_measured_pct": 47.51,
-          "memory_measured_pct": 50.44
+          "jobs_measured_pct": 98.22,
+          "cpu_hours_measured_pct": 47.08,
+          "memory_measured_pct": 50.17
         },
         "percentile": 89.1
       },
@@ -6974,17 +6956,11 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 12.4,
-      "percentile_efficiency": 12.3,
+      "percentile_cpu": 12.8,
+      "percentile_efficiency": 12.8,
       "percentile_cpu_180d": 81.3,
       "percentile_memory_180d": 92.8,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.1446,
-          "m": 0.0675,
-          "k": 0.45
-        },
         {
           "d": "2026-11-22",
           "c": 0.0132,
@@ -7473,7 +7449,7 @@
       "percentile_cpu": 8.0,
       "percentile_efficiency": 7.9,
       "percentile_cpu_180d": 7.1,
-      "percentile_memory_180d": 29.6,
+      "percentile_memory_180d": 30.3,
       "trends_30d": []
     },
     {
@@ -7546,34 +7522,34 @@
       "public_user_id": "usr_141c4c3d83ff",
       "display_pseudonym": "Misty Quartz",
       "is_benchmark": false,
-      "total_jobs": 5004,
-      "completed_jobs": 3052,
+      "total_jobs": 5005,
+      "completed_jobs": 3053,
       "failed_jobs": 1952,
-      "cpu_hours": 152709.203,
-      "memory_gb_hours": 623582.323,
+      "cpu_hours": 152709.632,
+      "memory_gb_hours": 623583.181,
       "gpu_hours": 0.0,
-      "walltime_hours": 14188.862,
-      "estimated_cost_dkk": 13054.54,
-      "underutilized_cost_dkk": 6510.51,
-      "cpu_efficiency": 0.341326,
-      "memory_efficiency": 0.196076,
-      "overall_efficiency": 0.268701,
-      "cpu_efficiency_180d": 0.286775,
-      "memory_efficiency_180d": 0.22995,
-      "overall_efficiency_180d": 0.258362,
+      "walltime_hours": 14188.916,
+      "estimated_cost_dkk": 13054.57,
+      "underutilized_cost_dkk": 6510.54,
+      "cpu_efficiency": 0.34109,
+      "memory_efficiency": 0.195959,
+      "overall_efficiency": 0.268524,
+      "cpu_efficiency_180d": 0.286446,
+      "memory_efficiency_180d": 0.229717,
+      "overall_efficiency_180d": 0.258081,
       "leaf_index": 28,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.3413,
+          "value": 0.3411,
           "weight": 0.6,
-          "contribution": 0.2048
+          "contribution": 0.2047
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.1961,
+          "value": 0.196,
           "weight": 0.4,
           "contribution": 0.0784
         }
@@ -7586,29 +7562,29 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.2868,
+            "value": 0.2864,
             "weight": 0.6,
-            "contribution": 0.1721
+            "contribution": 0.1719
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.2299,
+            "value": 0.2297,
             "weight": 0.4,
-            "contribution": 0.092
+            "contribution": 0.0919
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 892,
+          "jobs_measured": 893,
           "jobs_excluded": 83,
-          "jobs_measured_pct": 91.49,
+          "jobs_measured_pct": 91.5,
           "cpu_hours_measured_pct": 4.9,
           "memory_measured_pct": 3.45
         },
         "percentile": 76.3
       },
-      "average_queue_wait_seconds": 2536.7,
+      "average_queue_wait_seconds": 2536.2,
       "median_queue_wait_seconds": 27.0,
       "last_active": "2026-12-20",
       "active_days": 234,
@@ -7616,9 +7592,9 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 75.7,
+      "percentile_cpu": 75.2,
       "percentile_efficiency": 78.4,
-      "percentile_cpu_180d": 71.6,
+      "percentile_cpu_180d": 70.3,
       "percentile_memory_180d": 85.5,
       "trends_30d": [
         {
@@ -7755,9 +7731,9 @@
         },
         {
           "d": "2026-12-20",
-          "c": 0.0519,
-          "m": 0.4763,
-          "k": 54.56
+          "c": 0.0276,
+          "m": 0.2492,
+          "k": 54.59
         }
       ]
     },
@@ -7827,9 +7803,9 @@
       "cpu_efficiency": 0.585931,
       "memory_efficiency": 0.503412,
       "overall_efficiency": 0.544671,
-      "cpu_efficiency_180d": 0.562123,
-      "memory_efficiency_180d": 0.539805,
-      "overall_efficiency_180d": 0.550964,
+      "cpu_efficiency_180d": 0.561556,
+      "memory_efficiency_180d": 0.538496,
+      "overall_efficiency_180d": 0.550026,
       "leaf_index": 55,
       "leaf_index_components": [
         {
@@ -7855,25 +7831,25 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.5621,
+            "value": 0.5616,
             "weight": 0.6,
-            "contribution": 0.3373
+            "contribution": 0.3369
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.5398,
+            "value": 0.5385,
             "weight": 0.4,
-            "contribution": 0.2159
+            "contribution": 0.2154
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 8986,
+          "jobs_measured": 8888,
           "jobs_excluded": 88,
-          "jobs_measured_pct": 99.03,
-          "cpu_hours_measured_pct": 29.99,
-          "memory_measured_pct": 17.58
+          "jobs_measured_pct": 99.02,
+          "cpu_hours_measured_pct": 30.11,
+          "memory_measured_pct": 17.65
         },
         "percentile": 96.8
       },
@@ -7890,12 +7866,6 @@
       "percentile_cpu_180d": 92.3,
       "percentile_memory_180d": 100.0,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.3513,
-          "m": 0.4329,
-          "k": 488.68
-        },
         {
           "d": "2026-11-21",
           "c": 0.2768,
@@ -8162,7 +8132,7 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 15.0,
+      "percentile_cpu": 15.5,
       "percentile_efficiency": 14.5,
       "percentile_cpu_180d": 12.9,
       "percentile_memory_180d": 32.2,
@@ -8239,7 +8209,7 @@
           "cpu_hours_measured_pct": 22.01,
           "memory_measured_pct": 0.37
         },
-        "percentile": 68.6
+        "percentile": 67.9
       },
       "average_queue_wait_seconds": 146461.1,
       "median_queue_wait_seconds": 9488.0,
@@ -8249,9 +8219,9 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 42.9,
+      "percentile_cpu": 42.5,
       "percentile_efficiency": 68.7,
-      "percentile_cpu_180d": 45.8,
+      "percentile_cpu_180d": 46.5,
       "percentile_memory_180d": 89.5,
       "trends_30d": [
         {
@@ -8334,34 +8304,34 @@
       "public_user_id": "usr_46e30fc1959a",
       "display_pseudonym": "Scarlet Juniper",
       "is_benchmark": false,
-      "total_jobs": 38815,
+      "total_jobs": 38822,
       "completed_jobs": 35466,
-      "failed_jobs": 3349,
-      "cpu_hours": 142719.693,
-      "memory_gb_hours": 1893035.87,
+      "failed_jobs": 3356,
+      "cpu_hours": 142749.005,
+      "memory_gb_hours": 1893246.214,
       "gpu_hours": 0.0,
-      "walltime_hours": 14700.681,
-      "estimated_cost_dkk": 31729.64,
-      "underutilized_cost_dkk": 490.08,
-      "cpu_efficiency": 0.466314,
-      "memory_efficiency": 0.138715,
-      "overall_efficiency": 0.302515,
-      "cpu_efficiency_180d": 0.514922,
-      "memory_efficiency_180d": 0.124732,
-      "overall_efficiency_180d": 0.319827,
+      "walltime_hours": 14729.993,
+      "estimated_cost_dkk": 31733.53,
+      "underutilized_cost_dkk": 491.8,
+      "cpu_efficiency": 0.466042,
+      "memory_efficiency": 0.138758,
+      "overall_efficiency": 0.3024,
+      "cpu_efficiency_180d": 0.490439,
+      "memory_efficiency_180d": 0.123312,
+      "overall_efficiency_180d": 0.306876,
       "leaf_index": 34,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.4663,
+          "value": 0.466,
           "weight": 0.6,
-          "contribution": 0.2798
+          "contribution": 0.2796
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.1387,
+          "value": 0.1388,
           "weight": 0.4,
           "contribution": 0.0555
         }
@@ -8369,46 +8339,53 @@
       "leaf": {
         "version": "2.0",
         "window_days": 180,
-        "leaf_index": 36,
+        "leaf_index": 34,
         "leaf_index_components": [
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.5149,
+            "value": 0.4904,
             "weight": 0.6,
-            "contribution": 0.309
+            "contribution": 0.2943
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1247,
+            "value": 0.1233,
             "weight": 0.4,
-            "contribution": 0.0499
+            "contribution": 0.0493
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 6975,
-          "jobs_excluded": 2,
-          "jobs_measured_pct": 99.97,
-          "cpu_hours_measured_pct": 60.12,
-          "memory_measured_pct": 18.51
+          "jobs_measured": 6557,
+          "jobs_excluded": 4,
+          "jobs_measured_pct": 99.94,
+          "cpu_hours_measured_pct": 59.5,
+          "memory_measured_pct": 17.87
         },
-        "percentile": 85.3
+        "percentile": 84.0
       },
-      "average_queue_wait_seconds": 3737.1,
+      "average_queue_wait_seconds": 3736.4,
       "median_queue_wait_seconds": 4.0,
-      "last_active": "2026-11-14",
-      "active_days": 289,
+      "last_active": "2026-12-20",
+      "active_days": 290,
       "software_count": 0,
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 85.4,
       "percentile_efficiency": 81.5,
-      "percentile_cpu_180d": 89.0,
+      "percentile_cpu_180d": 87.7,
       "percentile_memory_180d": 71.1,
-      "trends_30d": []
+      "trends_30d": [
+        {
+          "d": "2026-12-20",
+          "c": 0.1415,
+          "m": 0.2134,
+          "k": 3.9
+        }
+      ]
     },
     {
       "public_user_id": "usr_ed5b489b17f4",
@@ -8524,7 +8501,7 @@
           "cpu_hours_measured_pct": 12.46,
           "memory_measured_pct": 11.15
         },
-        "percentile": 36.5
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 75.0,
       "median_queue_wait_seconds": 1.0,
@@ -8536,7 +8513,7 @@
       "favorite_software": null,
       "percentile_cpu": 40.7,
       "percentile_efficiency": 35.2,
-      "percentile_cpu_180d": 43.2,
+      "percentile_cpu_180d": 43.9,
       "percentile_memory_180d": 36.8,
       "trends_30d": []
     },
@@ -8704,7 +8681,7 @@
           "cpu_hours_measured_pct": 23.53,
           "memory_measured_pct": 12.16
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 3306.2,
       "median_queue_wait_seconds": 21.0,
@@ -8714,7 +8691,7 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 77.0,
+      "percentile_cpu": 77.4,
       "percentile_efficiency": 72.7,
       "percentile_cpu_180d": 39.4,
       "percentile_memory_180d": 59.2,
@@ -8797,7 +8774,7 @@
       "percentile_cpu": 2.7,
       "percentile_efficiency": 3.1,
       "percentile_cpu_180d": 2.6,
-      "percentile_memory_180d": 12.5,
+      "percentile_memory_180d": 13.2,
       "trends_30d": [
         {
           "d": "2026-12-14",
@@ -8811,29 +8788,29 @@
       "public_user_id": "usr_2fbc04d2997a",
       "display_pseudonym": "Azure Nova",
       "is_benchmark": false,
-      "total_jobs": 8555,
-      "completed_jobs": 4498,
-      "failed_jobs": 4057,
-      "cpu_hours": 224038.061,
-      "memory_gb_hours": 786744.635,
+      "total_jobs": 8560,
+      "completed_jobs": 4505,
+      "failed_jobs": 4055,
+      "cpu_hours": 224654.355,
+      "memory_gb_hours": 789595.922,
       "gpu_hours": 0.0,
-      "walltime_hours": 16107.118,
-      "estimated_cost_dkk": 20005.92,
-      "underutilized_cost_dkk": 8286.0,
-      "cpu_efficiency": 0.209966,
-      "memory_efficiency": 0.117817,
-      "overall_efficiency": 0.163892,
-      "cpu_efficiency_180d": 0.215485,
-      "memory_efficiency_180d": 0.125605,
-      "overall_efficiency_180d": 0.170545,
+      "walltime_hours": 16168.747,
+      "estimated_cost_dkk": 20053.41,
+      "underutilized_cost_dkk": 8369.84,
+      "cpu_efficiency": 0.211018,
+      "memory_efficiency": 0.117833,
+      "overall_efficiency": 0.164426,
+      "cpu_efficiency_180d": 0.216932,
+      "memory_efficiency_180d": 0.125609,
+      "overall_efficiency_180d": 0.17127,
       "leaf_index": 17,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.21,
+          "value": 0.211,
           "weight": 0.6,
-          "contribution": 0.126
+          "contribution": 0.1266
         },
         {
           "id": "memory",
@@ -8851,9 +8828,9 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.2155,
+            "value": 0.2169,
             "weight": 0.6,
-            "contribution": 0.1293
+            "contribution": 0.1302
           },
           {
             "id": "memory",
@@ -8865,24 +8842,24 @@
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 3561,
-          "jobs_excluded": 87,
-          "jobs_measured_pct": 97.62,
-          "cpu_hours_measured_pct": 47.93,
-          "memory_measured_pct": 6.19
+          "jobs_measured": 3569,
+          "jobs_excluded": 84,
+          "jobs_measured_pct": 97.7,
+          "cpu_hours_measured_pct": 50.43,
+          "memory_measured_pct": 6.09
         },
         "percentile": 62.8
       },
-      "average_queue_wait_seconds": 4179.6,
-      "median_queue_wait_seconds": 387.0,
-      "last_active": "2026-12-19",
-      "active_days": 292,
+      "average_queue_wait_seconds": 4177.2,
+      "median_queue_wait_seconds": 384.5,
+      "last_active": "2026-12-20",
+      "active_days": 293,
       "software_count": 0,
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 57.5,
-      "percentile_efficiency": 58.6,
+      "percentile_cpu": 58.4,
+      "percentile_efficiency": 59.0,
       "percentile_cpu_180d": 63.9,
       "percentile_memory_180d": 72.4,
       "trends_30d": [
@@ -8960,9 +8937,15 @@
         },
         {
           "d": "2026-12-19",
-          "c": 0.1382,
+          "c": 0.6912,
           "m": 0.0933,
-          "k": 120.44
+          "k": 18.51
+        },
+        {
+          "d": "2026-12-20",
+          "c": 0.6891,
+          "m": 0.1274,
+          "k": 149.43
         }
       ]
     },
@@ -9043,7 +9026,7 @@
       "percentile_cpu": 29.2,
       "percentile_efficiency": 20.3,
       "percentile_cpu_180d": 25.8,
-      "percentile_memory_180d": 23.7,
+      "percentile_memory_180d": 24.3,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -9377,7 +9360,7 @@
           "cpu_hours_measured_pct": 83.29,
           "memory_measured_pct": 2.71
         },
-        "percentile": 73.7
+        "percentile": 74.4
       },
       "average_queue_wait_seconds": 733.7,
       "median_queue_wait_seconds": 33.0,
@@ -9390,7 +9373,7 @@
       "percentile_cpu": 73.9,
       "percentile_efficiency": 70.9,
       "percentile_cpu_180d": 76.8,
-      "percentile_memory_180d": 53.9,
+      "percentile_memory_180d": 54.6,
       "trends_30d": []
     },
     {
@@ -9602,7 +9585,7 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 15.5,
+      "percentile_cpu": 15.9,
       "percentile_efficiency": 21.6,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
@@ -9682,7 +9665,7 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 15.9,
+      "percentile_cpu": 16.4,
       "percentile_efficiency": 68.3,
       "percentile_cpu_180d": 13.5,
       "percentile_memory_180d": 94.7,
@@ -9909,7 +9892,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 19.5,
-      "percentile_efficiency": 66.5,
+      "percentile_efficiency": 67.0,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -10038,10 +10021,10 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 58.4,
-      "percentile_efficiency": 48.9,
+      "percentile_cpu": 58.0,
+      "percentile_efficiency": 48.5,
       "percentile_cpu_180d": 62.6,
-      "percentile_memory_180d": 45.4,
+      "percentile_memory_180d": 46.1,
       "trends_30d": []
     },
     {
@@ -10098,36 +10081,36 @@
       "public_user_id": "usr_be53644ccb56",
       "display_pseudonym": "Steel Talon",
       "is_benchmark": false,
-      "total_jobs": 629,
-      "completed_jobs": 571,
+      "total_jobs": 649,
+      "completed_jobs": 591,
       "failed_jobs": 58,
-      "cpu_hours": 2979.052,
-      "memory_gb_hours": 9066.519,
+      "cpu_hours": 3032.133,
+      "memory_gb_hours": 9243.271,
       "gpu_hours": 0.0,
-      "walltime_hours": 293.062,
-      "estimated_cost_dkk": 193.88,
-      "underutilized_cost_dkk": 99.27,
-      "cpu_efficiency": 0.335777,
-      "memory_efficiency": 0.09086,
-      "overall_efficiency": 0.213318,
-      "cpu_efficiency_180d": 0.335777,
-      "memory_efficiency_180d": 0.09086,
-      "overall_efficiency_180d": 0.213318,
+      "walltime_hours": 298.284,
+      "estimated_cost_dkk": 197.33,
+      "underutilized_cost_dkk": 100.38,
+      "cpu_efficiency": 0.34447,
+      "memory_efficiency": 0.08955,
+      "overall_efficiency": 0.21701,
+      "cpu_efficiency_180d": 0.34447,
+      "memory_efficiency_180d": 0.08955,
+      "overall_efficiency_180d": 0.21701,
       "leaf_index": 24,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.3358,
+          "value": 0.3445,
           "weight": 0.6,
-          "contribution": 0.2015
+          "contribution": 0.2067
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.0909,
+          "value": 0.0896,
           "weight": 0.4,
-          "contribution": 0.0363
+          "contribution": 0.0358
         }
       ],
       "leaf": {
@@ -10138,39 +10121,39 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.3358,
+            "value": 0.3445,
             "weight": 0.6,
-            "contribution": 0.2015
+            "contribution": 0.2067
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0909,
+            "value": 0.0895,
             "weight": 0.4,
-            "contribution": 0.0363
+            "contribution": 0.0358
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 629,
+          "jobs_measured": 649,
           "jobs_excluded": 0,
           "jobs_measured_pct": 100.0,
-          "cpu_hours_measured_pct": 48.9,
-          "memory_measured_pct": 12.44
+          "cpu_hours_measured_pct": 49.23,
+          "memory_measured_pct": 12.65
         },
-        "percentile": 73.7
+        "percentile": 74.4
       },
-      "average_queue_wait_seconds": 4395.8,
-      "median_queue_wait_seconds": 1718.0,
-      "last_active": "2026-12-19",
-      "active_days": 29,
+      "average_queue_wait_seconds": 4284.1,
+      "median_queue_wait_seconds": 1676.0,
+      "last_active": "2026-12-20",
+      "active_days": 30,
       "software_count": 0,
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 74.8,
-      "percentile_efficiency": 67.8,
-      "percentile_cpu_180d": 75.5,
+      "percentile_cpu": 76.5,
+      "percentile_efficiency": 69.2,
+      "percentile_cpu_180d": 76.1,
       "percentile_memory_180d": 64.5,
       "trends_30d": [
         {
@@ -10280,6 +10263,12 @@
           "c": 0.4927,
           "m": 0.0138,
           "k": 1.37
+        },
+        {
+          "d": "2026-12-20",
+          "c": 0.61,
+          "m": 0.0484,
+          "k": 3.45
         }
       ]
     },
@@ -10397,7 +10386,7 @@
           "cpu_hours_measured_pct": 53.24,
           "memory_measured_pct": 13.17
         },
-        "percentile": 85.3
+        "percentile": 85.9
       },
       "average_queue_wait_seconds": 36281.4,
       "median_queue_wait_seconds": 16828.5,
@@ -10409,7 +10398,7 @@
       "favorite_software": null,
       "percentile_cpu": 87.2,
       "percentile_efficiency": 85.9,
-      "percentile_cpu_180d": 86.5,
+      "percentile_cpu_180d": 87.1,
       "percentile_memory_180d": 81.6,
       "trends_30d": [
         {
@@ -10490,21 +10479,21 @@
       "public_user_id": "usr_d78584853fbc",
       "display_pseudonym": "Dusty Glacier",
       "is_benchmark": false,
-      "total_jobs": 1958743,
-      "completed_jobs": 1591184,
-      "failed_jobs": 367559,
-      "cpu_hours": 1045753.855,
-      "memory_gb_hours": 10064190.019,
-      "gpu_hours": 6648.041,
-      "walltime_hours": 252854.779,
-      "estimated_cost_dkk": 271342.81,
-      "underutilized_cost_dkk": 82232.35,
-      "cpu_efficiency": 0.078384,
-      "memory_efficiency": 0.01126,
-      "overall_efficiency": 0.044822,
-      "cpu_efficiency_180d": 0.075365,
-      "memory_efficiency_180d": 0.008794,
-      "overall_efficiency_180d": 0.042079,
+      "total_jobs": 1960201,
+      "completed_jobs": 1592562,
+      "failed_jobs": 367639,
+      "cpu_hours": 1046327.139,
+      "memory_gb_hours": 10066108.027,
+      "gpu_hours": 6648.656,
+      "walltime_hours": 253013.573,
+      "estimated_cost_dkk": 271399.6,
+      "underutilized_cost_dkk": 82258.89,
+      "cpu_efficiency": 0.0784,
+      "memory_efficiency": 0.011256,
+      "overall_efficiency": 0.044828,
+      "cpu_efficiency_180d": 0.075387,
+      "memory_efficiency_180d": 0.008793,
+      "overall_efficiency_180d": 0.04209,
       "leaf_index": 5,
       "leaf_index_components": [
         {
@@ -10544,18 +10533,18 @@
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 1159403,
-          "jobs_excluded": 708,
+          "jobs_measured": 1160860,
+          "jobs_excluded": 709,
           "jobs_measured_pct": 99.94,
-          "cpu_hours_measured_pct": 49.51,
+          "cpu_hours_measured_pct": 49.52,
           "memory_measured_pct": 2.28
         },
         "percentile": 17.9
       },
-      "average_queue_wait_seconds": 1949.3,
+      "average_queue_wait_seconds": 1947.9,
       "median_queue_wait_seconds": 19.0,
-      "last_active": "2026-12-19",
-      "active_days": 508,
+      "last_active": "2026-12-20",
+      "active_days": 509,
       "software_count": 0,
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
@@ -10563,14 +10552,8 @@
       "percentile_cpu": 24.8,
       "percentile_efficiency": 17.6,
       "percentile_cpu_180d": 21.3,
-      "percentile_memory_180d": 19.7,
+      "percentile_memory_180d": 20.4,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.0844,
-          "m": 0.0087,
-          "k": 807.16
-        },
         {
           "d": "2026-11-21",
           "c": 0.0854,
@@ -10744,6 +10727,12 @@
           "c": 0.6795,
           "m": 0.1774,
           "k": 215.14
+        },
+        {
+          "d": "2026-12-20",
+          "c": 0.0927,
+          "m": 0.0079,
+          "k": 56.79
         }
       ]
     },
@@ -10822,9 +10811,9 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 47.3,
-      "percentile_efficiency": 48.5,
+      "percentile_efficiency": 48.0,
       "percentile_cpu_180d": 51.6,
-      "percentile_memory_180d": 62.5,
+      "percentile_memory_180d": 63.2,
       "trends_30d": []
     },
     {
@@ -10931,21 +10920,21 @@
       "public_user_id": "usr_a18851e61871",
       "display_pseudonym": "Coral Nova",
       "is_benchmark": false,
-      "total_jobs": 1129374,
-      "completed_jobs": 1101203,
-      "failed_jobs": 28171,
-      "cpu_hours": 1802050.077,
-      "memory_gb_hours": 24935769.374,
+      "total_jobs": 1129377,
+      "completed_jobs": 1101204,
+      "failed_jobs": 28173,
+      "cpu_hours": 1802056.334,
+      "memory_gb_hours": 24935794.402,
       "gpu_hours": 75.668,
-      "walltime_hours": 124547.699,
-      "estimated_cost_dkk": 417999.43,
-      "underutilized_cost_dkk": 22512.07,
-      "cpu_efficiency": 0.028377,
+      "walltime_hours": 124553.956,
+      "estimated_cost_dkk": 417999.84,
+      "underutilized_cost_dkk": 22512.48,
+      "cpu_efficiency": 0.028376,
       "memory_efficiency": 0.028761,
-      "overall_efficiency": 0.028569,
-      "cpu_efficiency_180d": 0.186551,
-      "memory_efficiency_180d": 0.116163,
-      "overall_efficiency_180d": 0.151357,
+      "overall_efficiency": 0.028568,
+      "cpu_efficiency_180d": 0.186288,
+      "memory_efficiency_180d": 0.11606,
+      "overall_efficiency_180d": 0.151174,
       "leaf_index": 3,
       "leaf_index_components": [
         {
@@ -10971,40 +10960,40 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1866,
+            "value": 0.1863,
             "weight": 0.6,
-            "contribution": 0.1119
+            "contribution": 0.1118
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1162,
+            "value": 0.1161,
             "weight": 0.4,
-            "contribution": 0.0465
+            "contribution": 0.0464
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 2239,
-          "jobs_excluded": 45,
-          "jobs_measured_pct": 98.03,
-          "cpu_hours_measured_pct": 36.98,
+          "jobs_measured": 2241,
+          "jobs_excluded": 46,
+          "jobs_measured_pct": 97.99,
+          "cpu_hours_measured_pct": 36.95,
           "memory_measured_pct": 18.77
         },
         "percentile": 59.6
       },
-      "average_queue_wait_seconds": 44187.8,
+      "average_queue_wait_seconds": 44187.7,
       "median_queue_wait_seconds": 184.0,
-      "last_active": "2026-12-12",
-      "active_days": 449,
+      "last_active": "2026-12-20",
+      "active_days": 450,
       "software_count": 0,
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 11.1,
-      "percentile_efficiency": 11.9,
+      "percentile_efficiency": 12.3,
       "percentile_cpu_180d": 57.4,
-      "percentile_memory_180d": 70.4,
+      "percentile_memory_180d": 69.7,
       "trends_30d": [
         {
           "d": "2026-11-23",
@@ -11083,6 +11072,12 @@
           "c": 0.2121,
           "m": 0.0297,
           "k": 0.02
+        },
+        {
+          "d": "2026-12-20",
+          "c": 0.0,
+          "m": 0.0009,
+          "k": 0.41
         }
       ]
     },
@@ -11167,9 +11162,9 @@
       "cpu_efficiency": 0.47211,
       "memory_efficiency": 0.137141,
       "overall_efficiency": 0.304625,
-      "cpu_efficiency_180d": 0.545472,
-      "memory_efficiency_180d": 0.111441,
-      "overall_efficiency_180d": 0.328456,
+      "cpu_efficiency_180d": 0.468558,
+      "memory_efficiency_180d": 0.120827,
+      "overall_efficiency_180d": 0.294692,
       "leaf_index": 34,
       "leaf_index_components": [
         {
@@ -11190,32 +11185,32 @@
       "leaf": {
         "version": "2.0",
         "window_days": 180,
-        "leaf_index": 37,
+        "leaf_index": 33,
         "leaf_index_components": [
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.5455,
+            "value": 0.4686,
             "weight": 0.6,
-            "contribution": 0.3273
+            "contribution": 0.2811
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1114,
+            "value": 0.1208,
             "weight": 0.4,
-            "contribution": 0.0446
+            "contribution": 0.0483
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 1319,
+          "jobs_measured": 1108,
           "jobs_excluded": 102,
-          "jobs_measured_pct": 92.82,
-          "cpu_hours_measured_pct": 58.8,
-          "memory_measured_pct": 4.1
+          "jobs_measured_pct": 91.57,
+          "cpu_hours_measured_pct": 58.5,
+          "memory_measured_pct": 4.11
         },
-        "percentile": 87.8
+        "percentile": 82.1
       },
       "average_queue_wait_seconds": 28289.5,
       "median_queue_wait_seconds": 540.0,
@@ -11227,15 +11222,9 @@
       "favorite_software": null,
       "percentile_cpu": 86.3,
       "percentile_efficiency": 81.9,
-      "percentile_cpu_180d": 91.0,
-      "percentile_memory_180d": 69.1,
+      "percentile_cpu_180d": 86.5,
+      "percentile_memory_180d": 70.4,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.3314,
-          "m": 0.23,
-          "k": 3.04
-        },
         {
           "d": "2026-11-21",
           "c": 0.044,
@@ -11381,14 +11370,8 @@
       "percentile_cpu": 39.8,
       "percentile_efficiency": 29.1,
       "percentile_cpu_180d": 42.6,
-      "percentile_memory_180d": 25.0,
+      "percentile_memory_180d": 25.7,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.1219,
-          "m": 0.0142,
-          "k": 110.84
-        },
         {
           "d": "2026-11-21",
           "c": 0.1904,
@@ -11437,9 +11420,9 @@
       "cpu_efficiency": 0.070002,
       "memory_efficiency": 0.007072,
       "overall_efficiency": 0.038537,
-      "cpu_efficiency_180d": 0.067462,
-      "memory_efficiency_180d": 0.007058,
-      "overall_efficiency_180d": 0.03726,
+      "cpu_efficiency_180d": 0.066719,
+      "memory_efficiency_180d": 0.007106,
+      "overall_efficiency_180d": 0.036913,
       "leaf_index": 4,
       "leaf_index_components": [
         {
@@ -11465,9 +11448,9 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.0675,
+            "value": 0.0667,
             "weight": 0.6,
-            "contribution": 0.0405
+            "contribution": 0.04
           },
           {
             "id": "memory",
@@ -11479,10 +11462,10 @@
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 36054,
+          "jobs_measured": 35670,
           "jobs_excluded": 1,
           "jobs_measured_pct": 100.0,
-          "cpu_hours_measured_pct": 51.42,
+          "cpu_hours_measured_pct": 51.44,
           "memory_measured_pct": 0.18
         },
         "percentile": 15.4
@@ -11498,7 +11481,7 @@
       "percentile_cpu": 23.0,
       "percentile_efficiency": 15.9,
       "percentile_cpu_180d": 18.1,
-      "percentile_memory_180d": 15.8,
+      "percentile_memory_180d": 16.4,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -11624,9 +11607,9 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 68.6,
+      "percentile_cpu": 68.1,
       "percentile_efficiency": 88.1,
-      "percentile_cpu_180d": 71.0,
+      "percentile_cpu_180d": 69.7,
       "percentile_memory_180d": 94.1,
       "trends_30d": [
         {
@@ -11761,9 +11744,9 @@
       "cpu_efficiency": 0.163287,
       "memory_efficiency": 0.046301,
       "overall_efficiency": 0.104794,
-      "cpu_efficiency_180d": 0.387519,
-      "memory_efficiency_180d": 0.052438,
-      "overall_efficiency_180d": 0.219978,
+      "cpu_efficiency_180d": 0.352424,
+      "memory_efficiency_180d": 0.05357,
+      "overall_efficiency_180d": 0.202997,
       "leaf_index": 12,
       "leaf_index_components": [
         {
@@ -11784,32 +11767,32 @@
       "leaf": {
         "version": "2.0",
         "window_days": 180,
-        "leaf_index": 25,
+        "leaf_index": 23,
         "leaf_index_components": [
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.3875,
+            "value": 0.3524,
             "weight": 0.6,
-            "contribution": 0.2325
+            "contribution": 0.2115
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0524,
+            "value": 0.0536,
             "weight": 0.4,
-            "contribution": 0.021
+            "contribution": 0.0214
           }
         ],
         "confidence": "medium",
         "measurement_coverage": {
-          "jobs_measured": 9550,
+          "jobs_measured": 9125,
           "jobs_excluded": 257,
-          "jobs_measured_pct": 97.38,
+          "jobs_measured_pct": 97.26,
           "cpu_hours_measured_pct": 100.0,
-          "memory_measured_pct": 1.54
+          "memory_measured_pct": 1.89
         },
-        "percentile": 75.0
+        "percentile": 72.4
       },
       "average_queue_wait_seconds": 958.8,
       "median_queue_wait_seconds": 21.0,
@@ -11821,8 +11804,8 @@
       "favorite_software": null,
       "percentile_cpu": 44.7,
       "percentile_efficiency": 41.4,
-      "percentile_cpu_180d": 80.0,
-      "percentile_memory_180d": 48.0,
+      "percentile_cpu_180d": 77.4,
+      "percentile_memory_180d": 49.3,
       "trends_30d": []
     },
     {
@@ -11889,7 +11872,7 @@
           "cpu_hours_measured_pct": 36.33,
           "memory_measured_pct": 1.32
         },
-        "percentile": 68.6
+        "percentile": 67.9
       },
       "average_queue_wait_seconds": 12899.4,
       "median_queue_wait_seconds": 12412.0,
@@ -11899,10 +11882,10 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 58.0,
-      "percentile_efficiency": 47.1,
+      "percentile_cpu": 57.5,
+      "percentile_efficiency": 46.7,
       "percentile_cpu_180d": 72.3,
-      "percentile_memory_180d": 46.1,
+      "percentile_memory_180d": 46.7,
       "trends_30d": []
     },
     {
@@ -11982,14 +11965,8 @@
       "percentile_cpu": 60.6,
       "percentile_efficiency": 59.9,
       "percentile_cpu_180d": 61.9,
-      "percentile_memory_180d": 52.6,
+      "percentile_memory_180d": 53.3,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.1646,
-          "m": 0.0557,
-          "k": 0.21
-        },
         {
           "d": "2026-11-24",
           "c": 0.1179,
@@ -12104,7 +12081,7 @@
           "cpu_hours_measured_pct": 72.79,
           "memory_measured_pct": 0.62
         },
-        "percentile": 68.6
+        "percentile": 67.9
       },
       "average_queue_wait_seconds": 887.7,
       "median_queue_wait_seconds": 1.0,
@@ -12409,8 +12386,8 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 14.6,
-      "percentile_efficiency": 8.4,
+      "percentile_cpu": 15.0,
+      "percentile_efficiency": 8.8,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -12739,7 +12716,7 @@
           "cpu_hours_measured_pct": 24.49,
           "memory_measured_pct": 2.24
         },
-        "percentile": 36.5
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 1794.0,
       "median_queue_wait_seconds": 26.5,
@@ -12751,15 +12728,9 @@
       "favorite_software": null,
       "percentile_cpu": 45.1,
       "percentile_efficiency": 45.4,
-      "percentile_cpu_180d": 41.3,
+      "percentile_cpu_180d": 40.6,
       "percentile_memory_180d": 36.2,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.2886,
-          "m": 0.0011,
-          "k": 6.46
-        },
         {
           "d": "2026-11-21",
           "c": 0.3331,
@@ -13316,7 +13287,7 @@
       "percentile_cpu": 28.8,
       "percentile_efficiency": 30.8,
       "percentile_cpu_180d": 27.1,
-      "percentile_memory_180d": 55.9,
+      "percentile_memory_180d": 56.6,
       "trends_30d": [
         {
           "d": "2026-12-03",
@@ -13454,9 +13425,9 @@
       "cpu_efficiency": 0.312713,
       "memory_efficiency": 0.320175,
       "overall_efficiency": 0.316444,
-      "cpu_efficiency_180d": 0.103767,
-      "memory_efficiency_180d": 0.308215,
-      "overall_efficiency_180d": 0.205991,
+      "cpu_efficiency_180d": 0.103343,
+      "memory_efficiency_180d": 0.316136,
+      "overall_efficiency_180d": 0.209739,
       "leaf_index": 32,
       "leaf_index_components": [
         {
@@ -13482,24 +13453,24 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1038,
+            "value": 0.1033,
             "weight": 0.6,
-            "contribution": 0.0623
+            "contribution": 0.062
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.3082,
+            "value": 0.3161,
             "weight": 0.4,
-            "contribution": 0.1233
+            "contribution": 0.1265
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 33225,
+          "jobs_measured": 32292,
           "jobs_excluded": 1676,
-          "jobs_measured_pct": 95.2,
-          "cpu_hours_measured_pct": 11.46,
+          "jobs_measured_pct": 95.07,
+          "cpu_hours_measured_pct": 11.44,
           "memory_measured_pct": 17.88
         },
         "percentile": 64.7
@@ -13515,14 +13486,8 @@
       "percentile_cpu": 71.2,
       "percentile_efficiency": 82.8,
       "percentile_cpu_180d": 29.0,
-      "percentile_memory_180d": 90.8,
+      "percentile_memory_180d": 91.4,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.2019,
-          "m": 0.7028,
-          "k": 1529.21
-        },
         {
           "d": "2026-11-21",
           "c": 0.2492,
@@ -13952,9 +13917,9 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 76.1,
+      "percentile_cpu": 75.7,
       "percentile_efficiency": 78.0,
-      "percentile_cpu_180d": 78.1,
+      "percentile_cpu_180d": 78.7,
       "percentile_memory_180d": 80.9,
       "trends_30d": []
     },
@@ -14033,9 +13998,9 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 55.8,
-      "percentile_efficiency": 59.0,
+      "percentile_efficiency": 58.6,
       "percentile_cpu_180d": 63.2,
-      "percentile_memory_180d": 54.6,
+      "percentile_memory_180d": 55.3,
       "trends_30d": []
     },
     {
@@ -14112,7 +14077,7 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 78.8,
+      "percentile_cpu": 79.2,
       "percentile_efficiency": 85.0,
       "percentile_cpu_180d": 94.8,
       "percentile_memory_180d": 97.4,
@@ -14194,7 +14159,7 @@
       "favorite_software": null,
       "percentile_cpu": 33.6,
       "percentile_efficiency": 22.5,
-      "percentile_cpu_180d": 32.9,
+      "percentile_cpu_180d": 33.5,
       "percentile_memory_180d": 17.8,
       "trends_30d": [
         {
@@ -14330,7 +14295,7 @@
       "percentile_cpu": 69.5,
       "percentile_efficiency": 77.1,
       "percentile_cpu_180d": 59.4,
-      "percentile_memory_180d": 79.6,
+      "percentile_memory_180d": 78.9,
       "trends_30d": [
         {
           "d": "2026-11-28",
@@ -14368,36 +14333,36 @@
       "public_user_id": "usr_315eeee8e9f8",
       "display_pseudonym": "Copper Talon",
       "is_benchmark": false,
-      "total_jobs": 16952,
-      "completed_jobs": 16302,
-      "failed_jobs": 650,
-      "cpu_hours": 41660.696,
-      "memory_gb_hours": 314384.19,
+      "total_jobs": 43629,
+      "completed_jobs": 39161,
+      "failed_jobs": 4468,
+      "cpu_hours": 41868.761,
+      "memory_gb_hours": 315216.451,
       "gpu_hours": 0.0,
-      "walltime_hours": 8820.582,
-      "estimated_cost_dkk": 5286.68,
-      "underutilized_cost_dkk": 4746.27,
-      "cpu_efficiency": 0.39691,
-      "memory_efficiency": 0.041965,
-      "overall_efficiency": 0.219438,
-      "cpu_efficiency_180d": 0.276317,
-      "memory_efficiency_180d": 0.023954,
-      "overall_efficiency_180d": 0.150135,
-      "leaf_index": 25,
+      "walltime_hours": 9028.647,
+      "estimated_cost_dkk": 5300.21,
+      "underutilized_cost_dkk": 4753.16,
+      "cpu_efficiency": 0.344338,
+      "memory_efficiency": 0.019913,
+      "overall_efficiency": 0.182125,
+      "cpu_efficiency_180d": 0.298988,
+      "memory_efficiency_180d": 0.010806,
+      "overall_efficiency_180d": 0.154897,
+      "leaf_index": 21,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.3969,
+          "value": 0.3443,
           "weight": 0.6,
-          "contribution": 0.2381
+          "contribution": 0.2066
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.042,
+          "value": 0.0199,
           "weight": 0.4,
-          "contribution": 0.0168
+          "contribution": 0.008
         }
       ],
       "leaf": {
@@ -14408,40 +14373,40 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.2763,
+            "value": 0.299,
             "weight": 0.6,
-            "contribution": 0.1658
+            "contribution": 0.1794
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.024,
+            "value": 0.0108,
             "weight": 0.4,
-            "contribution": 0.0096
+            "contribution": 0.0043
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 12010,
-          "jobs_excluded": 22,
-          "jobs_measured_pct": 99.82,
-          "cpu_hours_measured_pct": 28.9,
-          "memory_measured_pct": 14.48
+          "jobs_measured": 37143,
+          "jobs_excluded": 1566,
+          "jobs_measured_pct": 95.95,
+          "cpu_hours_measured_pct": 29.56,
+          "memory_measured_pct": 15.36
         },
         "percentile": 62.8
       },
-      "average_queue_wait_seconds": 20592.9,
-      "median_queue_wait_seconds": 1233.0,
+      "average_queue_wait_seconds": 8820.0,
+      "median_queue_wait_seconds": 1282.0,
       "last_active": "2026-12-20",
       "active_days": 82,
       "software_count": 0,
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 79.2,
-      "percentile_efficiency": 69.2,
-      "percentile_cpu_180d": 69.0,
-      "percentile_memory_180d": 31.6,
+      "percentile_cpu": 76.1,
+      "percentile_efficiency": 61.7,
+      "percentile_cpu_180d": 71.6,
+      "percentile_memory_180d": 23.7,
       "trends_30d": [
         {
           "d": "2026-11-21",
@@ -14505,9 +14470,9 @@
         },
         {
           "d": "2026-12-20",
-          "c": 0.4882,
-          "m": 0.0051,
-          "k": 0.06
+          "c": 0.3104,
+          "m": 0.0039,
+          "k": 13.58
         }
       ]
     },
@@ -15074,10 +15039,10 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 43.4,
+      "percentile_cpu": 42.9,
       "percentile_efficiency": 74.9,
       "percentile_cpu_180d": 18.7,
-      "percentile_memory_180d": 27.0,
+      "percentile_memory_180d": 27.6,
       "trends_30d": [
         {
           "d": "2026-11-30",
@@ -15394,7 +15359,7 @@
       "percentile_cpu": 38.5,
       "percentile_efficiency": 56.8,
       "percentile_cpu_180d": 5.2,
-      "percentile_memory_180d": 49.3,
+      "percentile_memory_180d": 50.0,
       "trends_30d": []
     },
     {
@@ -15413,9 +15378,9 @@
       "cpu_efficiency": 0.501242,
       "memory_efficiency": 0.155791,
       "overall_efficiency": 0.328516,
-      "cpu_efficiency_180d": 0.16598,
-      "memory_efficiency_180d": 0.073853,
-      "overall_efficiency_180d": 0.119916,
+      "cpu_efficiency_180d": 0.145593,
+      "memory_efficiency_180d": 0.040523,
+      "overall_efficiency_180d": 0.093058,
       "leaf_index": 36,
       "leaf_index_components": [
         {
@@ -15436,32 +15401,32 @@
       "leaf": {
         "version": "2.0",
         "window_days": 180,
-        "leaf_index": 13,
+        "leaf_index": 10,
         "leaf_index_components": [
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.166,
+            "value": 0.1456,
             "weight": 0.6,
-            "contribution": 0.0996
+            "contribution": 0.0874
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0739,
+            "value": 0.0405,
             "weight": 0.4,
-            "contribution": 0.0295
+            "contribution": 0.0162
           }
         ],
         "confidence": "medium",
         "measurement_coverage": {
-          "jobs_measured": 40,
+          "jobs_measured": 39,
           "jobs_excluded": 0,
           "jobs_measured_pct": 100.0,
-          "cpu_hours_measured_pct": 86.95,
-          "memory_measured_pct": 21.76
+          "cpu_hours_measured_pct": 86.94,
+          "memory_measured_pct": 9.92
         },
-        "percentile": 50.0
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 264.4,
       "median_queue_wait_seconds": 15.0,
@@ -15473,8 +15438,8 @@
       "favorite_software": null,
       "percentile_cpu": 88.9,
       "percentile_efficiency": 84.1,
-      "percentile_cpu_180d": 47.7,
-      "percentile_memory_180d": 57.9,
+      "percentile_cpu_180d": 41.9,
+      "percentile_memory_180d": 41.4,
       "trends_30d": [
         {
           "d": "2026-12-07",
@@ -15682,7 +15647,7 @@
       "percentile_cpu": 34.5,
       "percentile_efficiency": 24.7,
       "percentile_cpu_180d": 35.5,
-      "percentile_memory_180d": 13.8,
+      "percentile_memory_180d": 14.5,
       "trends_30d": [
         {
           "d": "2026-11-30",
@@ -16081,7 +16046,7 @@
           "cpu_hours_measured_pct": 23.03,
           "memory_measured_pct": 43.4
         },
-        "percentile": 50.0
+        "percentile": 49.4
       },
       "average_queue_wait_seconds": 75.4,
       "median_queue_wait_seconds": 0.0,
@@ -16093,8 +16058,8 @@
       "favorite_software": null,
       "percentile_cpu": 50.0,
       "percentile_efficiency": 44.1,
-      "percentile_cpu_180d": 53.5,
-      "percentile_memory_180d": 53.3,
+      "percentile_cpu_180d": 54.2,
+      "percentile_memory_180d": 53.9,
       "trends_30d": []
     },
     {
@@ -16113,9 +16078,9 @@
       "cpu_efficiency": 0.017363,
       "memory_efficiency": 0.016385,
       "overall_efficiency": 0.016874,
-      "cpu_efficiency_180d": 0.002425,
-      "memory_efficiency_180d": 0.002775,
-      "overall_efficiency_180d": 0.0026,
+      "cpu_efficiency_180d": 0.002439,
+      "memory_efficiency_180d": 0.002755,
+      "overall_efficiency_180d": 0.002597,
       "leaf_index": 2,
       "leaf_index_components": [
         {
@@ -16155,9 +16120,9 @@
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 4059,
+          "jobs_measured": 4023,
           "jobs_excluded": 236,
-          "jobs_measured_pct": 94.51,
+          "jobs_measured_pct": 94.46,
           "cpu_hours_measured_pct": 0.17,
           "memory_measured_pct": 0.23
         },
@@ -16206,9 +16171,9 @@
       "cpu_efficiency": 0.145217,
       "memory_efficiency": 0.094959,
       "overall_efficiency": 0.120088,
-      "cpu_efficiency_180d": 0.132886,
-      "memory_efficiency_180d": 0.07297,
-      "overall_efficiency_180d": 0.102928,
+      "cpu_efficiency_180d": 0.135839,
+      "memory_efficiency_180d": 0.074845,
+      "overall_efficiency_180d": 0.105342,
       "leaf_index": 13,
       "leaf_index_components": [
         {
@@ -16234,27 +16199,27 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1329,
+            "value": 0.1358,
             "weight": 0.6,
-            "contribution": 0.0797
+            "contribution": 0.0815
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.073,
+            "value": 0.0748,
             "weight": 0.4,
-            "contribution": 0.0292
+            "contribution": 0.0299
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 397,
+          "jobs_measured": 387,
           "jobs_excluded": 6,
-          "jobs_measured_pct": 98.51,
+          "jobs_measured_pct": 98.47,
           "cpu_hours_measured_pct": 24.8,
           "memory_measured_pct": 3.55
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 342.9,
       "median_queue_wait_seconds": 2.0,
@@ -16266,8 +16231,8 @@
       "favorite_software": null,
       "percentile_cpu": 39.4,
       "percentile_efficiency": 44.5,
-      "percentile_cpu_180d": 36.8,
-      "percentile_memory_180d": 56.6,
+      "percentile_cpu_180d": 38.7,
+      "percentile_memory_180d": 57.9,
       "trends_30d": [
         {
           "d": "2026-12-01",
@@ -16678,9 +16643,9 @@
       "cpu_efficiency": 0.348196,
       "memory_efficiency": 0.12382,
       "overall_efficiency": 0.236008,
-      "cpu_efficiency_180d": 0.393285,
-      "memory_efficiency_180d": 0.103114,
-      "overall_efficiency_180d": 0.248199,
+      "cpu_efficiency_180d": 0.397216,
+      "memory_efficiency_180d": 0.10393,
+      "overall_efficiency_180d": 0.250573,
       "leaf_index": 26,
       "leaf_index_components": [
         {
@@ -16706,27 +16671,27 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.3933,
+            "value": 0.3972,
             "weight": 0.6,
-            "contribution": 0.236
+            "contribution": 0.2383
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1031,
+            "value": 0.1039,
             "weight": 0.4,
-            "contribution": 0.0412
+            "contribution": 0.0416
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 893,
+          "jobs_measured": 884,
           "jobs_excluded": 80,
-          "jobs_measured_pct": 91.78,
-          "cpu_hours_measured_pct": 63.2,
-          "memory_measured_pct": 1.31
+          "jobs_measured_pct": 91.7,
+          "cpu_hours_measured_pct": 63.23,
+          "memory_measured_pct": 1.3
         },
-        "percentile": 78.2
+        "percentile": 77.6
       },
       "average_queue_wait_seconds": 2782.7,
       "median_queue_wait_seconds": 11.0,
@@ -16736,17 +16701,11 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 76.5,
+      "percentile_cpu": 77.0,
       "percentile_efficiency": 72.2,
       "percentile_cpu_180d": 80.6,
       "percentile_memory_180d": 67.1,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.1836,
-          "m": 0.0036,
-          "k": 4.84
-        },
         {
           "d": "2026-11-22",
           "c": 0.0612,
@@ -16820,8 +16779,8 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 75.2,
-      "percentile_efficiency": 62.6,
+      "percentile_cpu": 74.8,
+      "percentile_efficiency": 63.0,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -16905,12 +16864,6 @@
       "percentile_cpu_180d": 91.6,
       "percentile_memory_180d": 65.8,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.7821,
-          "m": 0.0723,
-          "k": 55.35
-        },
         {
           "d": "2026-11-21",
           "c": 0.6987,
@@ -17138,7 +17091,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 16.8,
-      "percentile_efficiency": 11.5,
+      "percentile_efficiency": 11.9,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -17147,80 +17100,80 @@
       "public_user_id": "usr_8a7745217ca9",
       "display_pseudonym": "Crimson Osprey",
       "is_benchmark": false,
-      "total_jobs": 909,
-      "completed_jobs": 637,
+      "total_jobs": 1014,
+      "completed_jobs": 742,
       "failed_jobs": 272,
-      "cpu_hours": 7857.271,
-      "memory_gb_hours": 59684.404,
+      "cpu_hours": 8119.718,
+      "memory_gb_hours": 61783.982,
       "gpu_hours": 0.0,
-      "walltime_hours": 649.859,
-      "estimated_cost_dkk": 971.37,
-      "underutilized_cost_dkk": 764.26,
-      "cpu_efficiency": 0.26994,
-      "memory_efficiency": 0.085168,
-      "overall_efficiency": 0.177554,
-      "cpu_efficiency_180d": 0.26994,
-      "memory_efficiency_180d": 0.085168,
-      "overall_efficiency_180d": 0.177554,
-      "leaf_index": 20,
+      "walltime_hours": 676.104,
+      "estimated_cost_dkk": 1005.49,
+      "underutilized_cost_dkk": 796.35,
+      "cpu_efficiency": 0.291663,
+      "memory_efficiency": 0.080589,
+      "overall_efficiency": 0.186126,
+      "cpu_efficiency_180d": 0.291663,
+      "memory_efficiency_180d": 0.080589,
+      "overall_efficiency_180d": 0.186126,
+      "leaf_index": 21,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.2699,
+          "value": 0.2917,
           "weight": 0.6,
-          "contribution": 0.162
+          "contribution": 0.175
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.0852,
+          "value": 0.0806,
           "weight": 0.4,
-          "contribution": 0.0341
+          "contribution": 0.0322
         }
       ],
       "leaf": {
         "version": "2.0",
         "window_days": 180,
-        "leaf_index": 20,
+        "leaf_index": 21,
         "leaf_index_components": [
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.2699,
+            "value": 0.2917,
             "weight": 0.6,
-            "contribution": 0.162
+            "contribution": 0.175
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0852,
+            "value": 0.0806,
             "weight": 0.4,
-            "contribution": 0.0341
+            "contribution": 0.0322
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 777,
+          "jobs_measured": 882,
           "jobs_excluded": 132,
-          "jobs_measured_pct": 85.48,
-          "cpu_hours_measured_pct": 26.85,
-          "memory_measured_pct": 7.41
+          "jobs_measured_pct": 86.98,
+          "cpu_hours_measured_pct": 27.76,
+          "memory_measured_pct": 7.79
         },
         "percentile": 68.6
       },
-      "average_queue_wait_seconds": 4499.9,
-      "median_queue_wait_seconds": 1996.0,
-      "last_active": "2026-12-16",
-      "active_days": 19,
+      "average_queue_wait_seconds": 4255.9,
+      "median_queue_wait_seconds": 2111.0,
+      "last_active": "2026-12-20",
+      "active_days": 20,
       "software_count": 0,
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 65.9,
-      "percentile_efficiency": 61.2,
-      "percentile_cpu_180d": 67.1,
-      "percentile_memory_180d": 63.2,
+      "percentile_cpu": 69.0,
+      "percentile_efficiency": 62.6,
+      "percentile_cpu_180d": 71.0,
+      "percentile_memory_180d": 61.8,
       "trends_30d": [
         {
           "d": "2026-11-27",
@@ -17317,6 +17270,12 @@
           "c": 0.4431,
           "m": 0.0363,
           "k": 26.85
+        },
+        {
+          "d": "2026-12-20",
+          "c": 0.447,
+          "m": 0.0467,
+          "k": 34.12
         }
       ]
     },
@@ -17386,9 +17345,9 @@
       "cpu_efficiency": 0.140514,
       "memory_efficiency": 0.050495,
       "overall_efficiency": 0.095504,
-      "cpu_efficiency_180d": 0.151293,
-      "memory_efficiency_180d": 0.059559,
-      "overall_efficiency_180d": 0.105426,
+      "cpu_efficiency_180d": 0.150461,
+      "memory_efficiency_180d": 0.059334,
+      "overall_efficiency_180d": 0.104898,
       "leaf_index": 10,
       "leaf_index_components": [
         {
@@ -17414,27 +17373,27 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1513,
+            "value": 0.1505,
             "weight": 0.6,
-            "contribution": 0.0908
+            "contribution": 0.0903
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0596,
+            "value": 0.0593,
             "weight": 0.4,
-            "contribution": 0.0238
+            "contribution": 0.0237
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 28709,
-          "jobs_excluded": 334,
-          "jobs_measured_pct": 98.85,
+          "jobs_measured": 28507,
+          "jobs_excluded": 279,
+          "jobs_measured_pct": 99.03,
           "cpu_hours_measured_pct": 56.44,
-          "memory_measured_pct": 9.47
+          "memory_measured_pct": 9.44
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 4661.0,
       "median_queue_wait_seconds": 79.0,
@@ -17446,15 +17405,9 @@
       "favorite_software": null,
       "percentile_cpu": 37.6,
       "percentile_efficiency": 37.0,
-      "percentile_cpu_180d": 43.9,
-      "percentile_memory_180d": 51.3,
+      "percentile_cpu_180d": 43.2,
+      "percentile_memory_180d": 52.0,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.013,
-          "m": 0.0226,
-          "k": 22.88
-        },
         {
           "d": "2026-11-21",
           "c": 0.0768,
@@ -17629,7 +17582,7 @@
           "cpu_hours_measured_pct": 26.38,
           "memory_measured_pct": 0.96
         },
-        "percentile": 47.4
+        "percentile": 48.1
       },
       "average_queue_wait_seconds": 2335.3,
       "median_queue_wait_seconds": 17.0,
@@ -17640,7 +17593,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 48.7,
-      "percentile_efficiency": 48.0,
+      "percentile_efficiency": 47.6,
       "percentile_cpu_180d": 58.7,
       "percentile_memory_180d": 9.9,
       "trends_30d": [
@@ -17674,9 +17627,9 @@
       "cpu_efficiency": 0.199968,
       "memory_efficiency": 0.0021,
       "overall_efficiency": 0.101034,
-      "cpu_efficiency_180d": 0.180062,
-      "memory_efficiency_180d": 0.003075,
-      "overall_efficiency_180d": 0.091568,
+      "cpu_efficiency_180d": 0.174315,
+      "memory_efficiency_180d": 0.003098,
+      "overall_efficiency_180d": 0.088706,
       "leaf_index": 12,
       "leaf_index_components": [
         {
@@ -17702,9 +17655,9 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1801,
+            "value": 0.1743,
             "weight": 0.6,
-            "contribution": 0.108
+            "contribution": 0.1046
           },
           {
             "id": "memory",
@@ -17716,13 +17669,13 @@
         ],
         "confidence": "medium",
         "measurement_coverage": {
-          "jobs_measured": 2649,
+          "jobs_measured": 2628,
           "jobs_excluded": 24,
           "jobs_measured_pct": 99.1,
-          "cpu_hours_measured_pct": 87.04,
-          "memory_measured_pct": 0.06
+          "cpu_hours_measured_pct": 86.2,
+          "memory_measured_pct": 0.08
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 6362.4,
       "median_queue_wait_seconds": 476.0,
@@ -17734,7 +17687,7 @@
       "favorite_software": null,
       "percentile_cpu": 54.9,
       "percentile_efficiency": 38.3,
-      "percentile_cpu_180d": 54.8,
+      "percentile_cpu_180d": 52.9,
       "percentile_memory_180d": 5.9,
       "trends_30d": [
         {
@@ -18093,7 +18046,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 10.2,
-      "percentile_efficiency": 11.0,
+      "percentile_efficiency": 11.5,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -18105,11 +18058,11 @@
       "total_jobs": 18266,
       "completed_jobs": 15442,
       "failed_jobs": 2824,
-      "cpu_hours": 758493.486,
-      "memory_gb_hours": 14859982.771,
+      "cpu_hours": 758973.525,
+      "memory_gb_hours": 14869583.549,
       "gpu_hours": 0.0,
-      "walltime_hours": 50446.013,
-      "estimated_cost_dkk": 241524.27,
+      "walltime_hours": 50566.023,
+      "estimated_cost_dkk": 241680.29,
       "underutilized_cost_dkk": 6673.06,
       "cpu_efficiency": 0.09794,
       "memory_efficiency": 0.056528,
@@ -18159,14 +18112,14 @@
           "jobs_measured": 4378,
           "jobs_excluded": 64,
           "jobs_measured_pct": 98.56,
-          "cpu_hours_measured_pct": 28.59,
-          "memory_measured_pct": 14.75
+          "cpu_hours_measured_pct": 27.46,
+          "memory_measured_pct": 14.02
         },
         "percentile": 59.6
       },
       "average_queue_wait_seconds": 12092.1,
       "median_queue_wait_seconds": 23.0,
-      "last_active": "2026-12-19",
+      "last_active": "2026-12-20",
       "active_days": 368,
       "software_count": 0,
       "recommendation_count": 2,
@@ -18177,12 +18130,6 @@
       "percentile_cpu_180d": 56.8,
       "percentile_memory_180d": 71.7,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.0723,
-          "m": 0.1062,
-          "k": 124.18
-        },
         {
           "d": "2026-11-21",
           "c": 0.1473,
@@ -18238,10 +18185,10 @@
           "k": 17.44
         },
         {
-          "d": "2026-12-19",
+          "d": "2026-12-20",
           "c": 0.0,
           "m": null,
-          "k": 387.46
+          "k": 543.47
         }
       ]
     },
@@ -18309,7 +18256,7 @@
           "cpu_hours_measured_pct": 0.81,
           "memory_measured_pct": 1.56
         },
-        "percentile": 50.0
+        "percentile": 49.4
       },
       "average_queue_wait_seconds": 192.5,
       "median_queue_wait_seconds": 0.0,
@@ -18401,7 +18348,7 @@
       "favorite_software": null,
       "percentile_cpu": 90.7,
       "percentile_efficiency": 83.3,
-      "percentile_cpu_180d": 89.7,
+      "percentile_cpu_180d": 90.3,
       "percentile_memory_180d": 73.7,
       "trends_30d": []
     },
@@ -18519,7 +18466,7 @@
           "cpu_hours_measured_pct": 17.73,
           "memory_measured_pct": 0.02
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 283856.8,
       "median_queue_wait_seconds": 16670.0,
@@ -18531,7 +18478,7 @@
       "favorite_software": null,
       "percentile_cpu": 31.4,
       "percentile_efficiency": 26.4,
-      "percentile_cpu_180d": 54.2,
+      "percentile_cpu_180d": 54.8,
       "percentile_memory_180d": 1.3,
       "trends_30d": []
     },
@@ -18695,12 +18642,6 @@
       "percentile_memory_180d": 9.2,
       "trends_30d": [
         {
-          "d": "2026-11-20",
-          "c": 0.4486,
-          "m": 0.0107,
-          "k": 8.48
-        },
-        {
           "d": "2026-11-24",
           "c": 0.1225,
           "m": 0.0052,
@@ -18727,18 +18668,18 @@
       "total_jobs": 602999,
       "completed_jobs": 566694,
       "failed_jobs": 36305,
-      "cpu_hours": 136951.104,
-      "memory_gb_hours": 558056.669,
+      "cpu_hours": 136969.742,
+      "memory_gb_hours": 558093.944,
       "gpu_hours": 0.0,
-      "walltime_hours": 21161.696,
-      "estimated_cost_dkk": 11952.42,
-      "underutilized_cost_dkk": 4992.48,
-      "cpu_efficiency": 0.03274,
+      "walltime_hours": 21164.026,
+      "estimated_cost_dkk": 11953.63,
+      "underutilized_cost_dkk": 4988.85,
+      "cpu_efficiency": 0.032742,
       "memory_efficiency": 0.00327,
-      "overall_efficiency": 0.018005,
-      "cpu_efficiency_180d": 0.09152,
-      "memory_efficiency_180d": 0.008499,
-      "overall_efficiency_180d": 0.050009,
+      "overall_efficiency": 0.018006,
+      "cpu_efficiency_180d": 0.091531,
+      "memory_efficiency_180d": 0.008498,
+      "overall_efficiency_180d": 0.050015,
       "leaf_index": 2,
       "leaf_index_components": [
         {
@@ -18778,10 +18719,10 @@
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 53671,
-          "jobs_excluded": 544,
+          "jobs_measured": 53672,
+          "jobs_excluded": 543,
           "jobs_measured_pct": 99.0,
-          "cpu_hours_measured_pct": 49.74,
+          "cpu_hours_measured_pct": 49.97,
           "memory_measured_pct": 12.35
         },
         "percentile": 20.5
@@ -18794,7 +18735,7 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 12.8,
+      "percentile_cpu": 13.3,
       "percentile_efficiency": 7.5,
       "percentile_cpu_180d": 25.2,
       "percentile_memory_180d": 18.4,
@@ -18885,15 +18826,15 @@
         },
         {
           "d": "2026-12-19",
-          "c": 0.4333,
+          "c": 0.4539,
           "m": 0.0119,
-          "k": 72.72
+          "k": 64.57
         },
         {
           "d": "2026-12-20",
-          "c": 0.6379,
+          "c": 0.5774,
           "m": 0.0071,
-          "k": 8.02
+          "k": 17.38
         }
       ]
     },
@@ -19111,7 +19052,7 @@
           "cpu_hours_measured_pct": 38.08,
           "memory_measured_pct": 1.85
         },
-        "percentile": 36.5
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 1901.9,
       "median_queue_wait_seconds": 26.0,
@@ -19121,10 +19062,10 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 42.0,
+      "percentile_cpu": 41.6,
       "percentile_efficiency": 29.5,
-      "percentile_cpu_180d": 44.5,
-      "percentile_memory_180d": 14.5,
+      "percentile_cpu_180d": 45.2,
+      "percentile_memory_180d": 15.1,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -19444,9 +19385,9 @@
       "cpu_efficiency": 0.604888,
       "memory_efficiency": 0.211826,
       "overall_efficiency": 0.408357,
-      "cpu_efficiency_180d": 0.708161,
-      "memory_efficiency_180d": 0.202583,
-      "overall_efficiency_180d": 0.455372,
+      "cpu_efficiency_180d": 0.716394,
+      "memory_efficiency_180d": 0.204501,
+      "overall_efficiency_180d": 0.460448,
       "leaf_index": 45,
       "leaf_index_components": [
         {
@@ -19472,25 +19413,25 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.7082,
+            "value": 0.7164,
             "weight": 0.6,
-            "contribution": 0.4249
+            "contribution": 0.4298
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.2026,
+            "value": 0.2045,
             "weight": 0.4,
-            "contribution": 0.081
+            "contribution": 0.0818
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 10508,
-          "jobs_excluded": 410,
-          "jobs_measured_pct": 96.24,
-          "cpu_hours_measured_pct": 43.21,
-          "memory_measured_pct": 2.88
+          "jobs_measured": 10341,
+          "jobs_excluded": 408,
+          "jobs_measured_pct": 96.2,
+          "cpu_hours_measured_pct": 43.23,
+          "memory_measured_pct": 2.79
         },
         "percentile": 94.9
       },
@@ -19702,12 +19643,6 @@
       "percentile_cpu_180d": 100.0,
       "percentile_memory_180d": 58.6,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.4278,
-          "m": 1.2564,
-          "k": 390.14
-        },
         {
           "d": "2026-11-21",
           "c": 0.9291,
@@ -19924,9 +19859,9 @@
       "cpu_efficiency": 0.445557,
       "memory_efficiency": 0.226566,
       "overall_efficiency": 0.336062,
-      "cpu_efficiency_180d": 0.445111,
-      "memory_efficiency_180d": 0.184787,
-      "overall_efficiency_180d": 0.314949,
+      "cpu_efficiency_180d": 0.437828,
+      "memory_efficiency_180d": 0.18512,
+      "overall_efficiency_180d": 0.311474,
       "leaf_index": 36,
       "leaf_index_components": [
         {
@@ -19952,27 +19887,27 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.4451,
+            "value": 0.4378,
             "weight": 0.6,
-            "contribution": 0.2671
+            "contribution": 0.2627
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1848,
+            "value": 0.1851,
             "weight": 0.4,
-            "contribution": 0.0739
+            "contribution": 0.074
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 77,
+          "jobs_measured": 76,
           "jobs_excluded": 5,
-          "jobs_measured_pct": 93.9,
-          "cpu_hours_measured_pct": 36.48,
-          "memory_measured_pct": 1.16
+          "jobs_measured_pct": 93.83,
+          "cpu_hours_measured_pct": 35.81,
+          "memory_measured_pct": 1.18
         },
-        "percentile": 82.7
+        "percentile": 84.0
       },
       "average_queue_wait_seconds": 2276.6,
       "median_queue_wait_seconds": 22.0,
@@ -19984,8 +19919,8 @@
       "favorite_software": null,
       "percentile_cpu": 83.6,
       "percentile_efficiency": 86.8,
-      "percentile_cpu_180d": 85.2,
-      "percentile_memory_180d": 78.9,
+      "percentile_cpu_180d": 84.5,
+      "percentile_memory_180d": 79.6,
       "trends_30d": [
         {
           "d": "2026-12-03",
@@ -19999,36 +19934,36 @@
       "public_user_id": "usr_817d14f0458a",
       "display_pseudonym": "Lunar Aster",
       "is_benchmark": false,
-      "total_jobs": 107525,
-      "completed_jobs": 85206,
-      "failed_jobs": 22319,
-      "cpu_hours": 133840.178,
-      "memory_gb_hours": 333775.073,
+      "total_jobs": 107552,
+      "completed_jobs": 85238,
+      "failed_jobs": 22314,
+      "cpu_hours": 134264.622,
+      "memory_gb_hours": 336195.634,
       "gpu_hours": 0.0,
-      "walltime_hours": 30353.252,
-      "estimated_cost_dkk": 9700.81,
-      "underutilized_cost_dkk": 3800.45,
-      "cpu_efficiency": 0.437438,
-      "memory_efficiency": 0.227097,
-      "overall_efficiency": 0.332267,
-      "cpu_efficiency_180d": 0.418096,
-      "memory_efficiency_180d": 0.250076,
-      "overall_efficiency_180d": 0.334086,
+      "walltime_hours": 30410.199,
+      "estimated_cost_dkk": 9740.62,
+      "underutilized_cost_dkk": 3764.51,
+      "cpu_efficiency": 0.437927,
+      "memory_efficiency": 0.227145,
+      "overall_efficiency": 0.332536,
+      "cpu_efficiency_180d": 0.41815,
+      "memory_efficiency_180d": 0.250007,
+      "overall_efficiency_180d": 0.334079,
       "leaf_index": 35,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.4374,
+          "value": 0.4379,
           "weight": 0.6,
-          "contribution": 0.2625
+          "contribution": 0.2628
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
           "value": 0.2271,
           "weight": 0.4,
-          "contribution": 0.0908
+          "contribution": 0.0909
         }
       ],
       "leaf": {
@@ -20046,22 +19981,22 @@
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.2501,
+            "value": 0.25,
             "weight": 0.4,
             "contribution": 0.1
           }
         ],
         "confidence": "medium",
         "measurement_coverage": {
-          "jobs_measured": 34863,
-          "jobs_excluded": 274,
-          "jobs_measured_pct": 99.22,
-          "cpu_hours_measured_pct": 54.28,
-          "memory_measured_pct": 62.97
+          "jobs_measured": 34827,
+          "jobs_excluded": 269,
+          "jobs_measured_pct": 99.23,
+          "cpu_hours_measured_pct": 55.2,
+          "memory_measured_pct": 62.42
         },
-        "percentile": 83.3
+        "percentile": 84.6
       },
-      "average_queue_wait_seconds": 1413.9,
+      "average_queue_wait_seconds": 1413.5,
       "median_queue_wait_seconds": 19.0,
       "last_active": "2026-12-20",
       "active_days": 285,
@@ -20074,12 +20009,6 @@
       "percentile_cpu_180d": 82.6,
       "percentile_memory_180d": 86.8,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.7616,
-          "m": 0.1968,
-          "k": 18.85
-        },
         {
           "d": "2026-11-21",
           "c": 0.6642,
@@ -20244,15 +20173,15 @@
         },
         {
           "d": "2026-12-19",
-          "c": 1.0139,
+          "c": 1.0542,
           "m": 0.2983,
-          "k": 254.49
+          "k": 205.78
         },
         {
           "d": "2026-12-20",
-          "c": 1.0195,
-          "m": 0.2348,
-          "k": 8.99
+          "c": 1.0077,
+          "m": 0.2891,
+          "k": 97.5
         }
       ]
     },
@@ -20338,9 +20267,9 @@
       "cpu_efficiency": 0.212646,
       "memory_efficiency": 0.207422,
       "overall_efficiency": 0.210034,
-      "cpu_efficiency_180d": 0.354175,
-      "memory_efficiency_180d": 0.477163,
-      "overall_efficiency_180d": 0.415669,
+      "cpu_efficiency_180d": 0.352768,
+      "memory_efficiency_180d": 0.476931,
+      "overall_efficiency_180d": 0.414849,
       "leaf_index": 21,
       "leaf_index_components": [
         {
@@ -20366,24 +20295,24 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.3542,
+            "value": 0.3528,
             "weight": 0.6,
-            "contribution": 0.2125
+            "contribution": 0.2117
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.4772,
+            "value": 0.4769,
             "weight": 0.4,
-            "contribution": 0.1909
+            "contribution": 0.1908
           }
         ],
         "confidence": "medium",
         "measurement_coverage": {
-          "jobs_measured": 66689,
+          "jobs_measured": 66429,
           "jobs_excluded": 424,
           "jobs_measured_pct": 99.37,
-          "cpu_hours_measured_pct": 50.51,
+          "cpu_hours_measured_pct": 50.37,
           "memory_measured_pct": 100.0
         },
         "percentile": 89.7
@@ -20397,8 +20326,8 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 58.8,
-      "percentile_efficiency": 67.0,
-      "percentile_cpu_180d": 77.4,
+      "percentile_efficiency": 67.4,
+      "percentile_cpu_180d": 78.1,
       "percentile_memory_180d": 98.0,
       "trends_30d": [
         {
@@ -20801,7 +20730,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 72.1,
-      "percentile_efficiency": 63.4,
+      "percentile_efficiency": 63.9,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -20985,7 +20914,7 @@
           "cpu_hours_measured_pct": 47.94,
           "memory_measured_pct": 0.98
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 1188.7,
       "median_queue_wait_seconds": 67.0,
@@ -20997,8 +20926,8 @@
       "favorite_software": null,
       "percentile_cpu": 49.1,
       "percentile_efficiency": 33.5,
-      "percentile_cpu_180d": 52.9,
-      "percentile_memory_180d": 11.2,
+      "percentile_cpu_180d": 53.5,
+      "percentile_memory_180d": 11.8,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -21284,7 +21213,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 3.1,
-      "percentile_efficiency": 12.8,
+      "percentile_efficiency": 13.2,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -21420,9 +21349,9 @@
       "cpu_efficiency": 0.244911,
       "memory_efficiency": 0.196454,
       "overall_efficiency": 0.220683,
-      "cpu_efficiency_180d": 0.2762,
-      "memory_efficiency_180d": 0.160325,
-      "overall_efficiency_180d": 0.218262,
+      "cpu_efficiency_180d": 0.276942,
+      "memory_efficiency_180d": 0.160155,
+      "overall_efficiency_180d": 0.218549,
       "leaf_index": 23,
       "leaf_index_components": [
         {
@@ -21448,27 +21377,27 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.2762,
+            "value": 0.2769,
             "weight": 0.6,
-            "contribution": 0.1657
+            "contribution": 0.1662
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1603,
+            "value": 0.1602,
             "weight": 0.4,
             "contribution": 0.0641
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 750,
+          "jobs_measured": 748,
           "jobs_excluded": 57,
-          "jobs_measured_pct": 92.94,
-          "cpu_hours_measured_pct": 3.1,
-          "memory_measured_pct": 2.41
+          "jobs_measured_pct": 92.92,
+          "cpu_hours_measured_pct": 3.23,
+          "memory_measured_pct": 2.52
         },
-        "percentile": 71.8
+        "percentile": 72.4
       },
       "average_queue_wait_seconds": 12915.2,
       "median_queue_wait_seconds": 2.0,
@@ -21480,7 +21409,7 @@
       "favorite_software": null,
       "percentile_cpu": 64.2,
       "percentile_efficiency": 69.6,
-      "percentile_cpu_180d": 68.4,
+      "percentile_cpu_180d": 67.7,
       "percentile_memory_180d": 77.0,
       "trends_30d": [
         {
@@ -21690,7 +21619,7 @@
       "percentile_cpu": 3.5,
       "percentile_efficiency": 3.5,
       "percentile_cpu_180d": 3.2,
-      "percentile_memory_180d": 16.4,
+      "percentile_memory_180d": 17.1,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -21835,7 +21764,7 @@
           "cpu_hours_measured_pct": 10.93,
           "memory_measured_pct": 16.32
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 8.3,
       "median_queue_wait_seconds": 0.5,
@@ -21858,18 +21787,18 @@
       "total_jobs": 797,
       "completed_jobs": 376,
       "failed_jobs": 421,
-      "cpu_hours": 60254.343,
-      "memory_gb_hours": 1453263.48,
+      "cpu_hours": 60830.389,
+      "memory_gb_hours": 1465552.476,
       "gpu_hours": 0.0,
-      "walltime_hours": 7591.781,
-      "estimated_cost_dkk": 23652.84,
+      "walltime_hours": 7639.785,
+      "estimated_cost_dkk": 23852.54,
       "underutilized_cost_dkk": 16345.07,
       "cpu_efficiency": 0.405594,
       "memory_efficiency": 0.120946,
       "overall_efficiency": 0.26327,
-      "cpu_efficiency_180d": 0.380937,
-      "memory_efficiency_180d": 0.139162,
-      "overall_efficiency_180d": 0.26005,
+      "cpu_efficiency_180d": 0.38538,
+      "memory_efficiency_180d": 0.143035,
+      "overall_efficiency_180d": 0.264207,
       "leaf_index": 29,
       "leaf_index_components": [
         {
@@ -21890,36 +21819,36 @@
       "leaf": {
         "version": "2.0",
         "window_days": 180,
-        "leaf_index": 28,
+        "leaf_index": 29,
         "leaf_index_components": [
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.3809,
+            "value": 0.3854,
             "weight": 0.6,
-            "contribution": 0.2286
+            "contribution": 0.2312
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1392,
+            "value": 0.143,
             "weight": 0.4,
-            "contribution": 0.0557
+            "contribution": 0.0572
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 396,
-          "jobs_excluded": 25,
-          "jobs_measured_pct": 94.06,
-          "cpu_hours_measured_pct": 56.7,
-          "memory_measured_pct": 0.58
+          "jobs_measured": 372,
+          "jobs_excluded": 23,
+          "jobs_measured_pct": 94.18,
+          "cpu_hours_measured_pct": 54.85,
+          "memory_measured_pct": 0.57
         },
         "percentile": 78.2
       },
       "average_queue_wait_seconds": 2461.6,
       "median_queue_wait_seconds": 23.0,
-      "last_active": "2026-12-19",
+      "last_active": "2026-12-20",
       "active_days": 169,
       "software_count": 0,
       "recommendation_count": 1,
@@ -21927,15 +21856,9 @@
       "favorite_software": null,
       "percentile_cpu": 79.6,
       "percentile_efficiency": 76.2,
-      "percentile_cpu_180d": 78.7,
+      "percentile_cpu_180d": 80.0,
       "percentile_memory_180d": 75.0,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.0093,
-          "m": 0.0161,
-          "k": 0.03
-        },
         {
           "d": "2026-11-21",
           "c": 0.8862,
@@ -22045,10 +21968,10 @@
           "k": 309.34
         },
         {
-          "d": "2026-12-19",
+          "d": "2026-12-20",
           "c": 0.0,
           "m": null,
-          "k": 392.4
+          "k": 592.09
         }
       ]
     },
@@ -22109,11 +22032,11 @@
       "total_jobs": 50,
       "completed_jobs": 18,
       "failed_jobs": 32,
-      "cpu_hours": 58244.588,
-      "memory_gb_hours": 700328.372,
+      "cpu_hours": 59204.666,
+      "memory_gb_hours": 705128.761,
       "gpu_hours": 0.0,
-      "walltime_hours": 3468.106,
-      "estimated_cost_dkk": 11384.73,
+      "walltime_hours": 3492.108,
+      "estimated_cost_dkk": 11462.73,
       "underutilized_cost_dkk": 9408.01,
       "cpu_efficiency": 0.196791,
       "memory_efficiency": 0.128444,
@@ -22163,14 +22086,14 @@
           "jobs_measured": 36,
           "jobs_excluded": 3,
           "jobs_measured_pct": 92.31,
-          "cpu_hours_measured_pct": 14.1,
+          "cpu_hours_measured_pct": 13.84,
           "memory_measured_pct": 0.12
         },
         "percentile": 60.9
       },
       "average_queue_wait_seconds": 19592.4,
       "median_queue_wait_seconds": 6864.0,
-      "last_active": "2026-12-19",
+      "last_active": "2026-12-20",
       "active_days": 41,
       "software_count": 0,
       "recommendation_count": 2,
@@ -22212,10 +22135,10 @@
           "k": 199.69
         },
         {
-          "d": "2026-12-19",
+          "d": "2026-12-20",
           "c": 0.0,
           "m": null,
-          "k": 197.88
+          "k": 275.89
         }
       ]
     },
@@ -22289,36 +22212,36 @@
       "public_user_id": "usr_e03fc5fcaacd",
       "display_pseudonym": "Green Talon",
       "is_benchmark": false,
-      "total_jobs": 3306,
-      "completed_jobs": 3220,
+      "total_jobs": 3316,
+      "completed_jobs": 3230,
       "failed_jobs": 86,
-      "cpu_hours": 231.95,
-      "memory_gb_hours": 945.667,
+      "cpu_hours": 232.211,
+      "memory_gb_hours": 946.362,
       "gpu_hours": 0.0,
-      "walltime_hours": 101.396,
-      "estimated_cost_dkk": 19.74,
-      "underutilized_cost_dkk": 15.0,
-      "cpu_efficiency": 0.099645,
-      "memory_efficiency": 0.08027,
-      "overall_efficiency": 0.089957,
-      "cpu_efficiency_180d": 0.099645,
-      "memory_efficiency_180d": 0.08027,
-      "overall_efficiency_180d": 0.089957,
+      "walltime_hours": 101.464,
+      "estimated_cost_dkk": 19.76,
+      "underutilized_cost_dkk": 15.02,
+      "cpu_efficiency": 0.099429,
+      "memory_efficiency": 0.08008,
+      "overall_efficiency": 0.089755,
+      "cpu_efficiency_180d": 0.099429,
+      "memory_efficiency_180d": 0.08008,
+      "overall_efficiency_180d": 0.089755,
       "leaf_index": 9,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.0996,
+          "value": 0.0994,
           "weight": 0.6,
-          "contribution": 0.0598
+          "contribution": 0.0597
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.0803,
+          "value": 0.0801,
           "weight": 0.4,
-          "contribution": 0.0321
+          "contribution": 0.032
         }
       ],
       "leaf": {
@@ -22329,32 +22252,32 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.0996,
+            "value": 0.0994,
             "weight": 0.6,
-            "contribution": 0.0598
+            "contribution": 0.0597
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0803,
+            "value": 0.0801,
             "weight": 0.4,
-            "contribution": 0.0321
+            "contribution": 0.032
           }
         ],
         "confidence": "medium",
         "measurement_coverage": {
-          "jobs_measured": 3306,
+          "jobs_measured": 3316,
           "jobs_excluded": 0,
           "jobs_measured_pct": 100.0,
-          "cpu_hours_measured_pct": 21.52,
+          "cpu_hours_measured_pct": 21.51,
           "memory_measured_pct": 100.0
         },
         "percentile": 31.4
       },
       "average_queue_wait_seconds": 7.1,
       "median_queue_wait_seconds": 1.0,
-      "last_active": "2026-12-19",
-      "active_days": 98,
+      "last_active": "2026-12-20",
+      "active_days": 99,
       "software_count": 0,
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
@@ -22364,12 +22287,6 @@
       "percentile_cpu_180d": 27.7,
       "percentile_memory_180d": 61.2,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.0299,
-          "m": 0.0117,
-          "k": 0.02
-        },
         {
           "d": "2026-11-21",
           "c": 0.0352,
@@ -22543,6 +22460,12 @@
           "c": 0.0253,
           "m": 0.0158,
           "k": 0.01
+        },
+        {
+          "d": "2026-12-20",
+          "c": 0.0282,
+          "m": 0.0171,
+          "k": 0.02
         }
       ]
     },
@@ -22620,7 +22543,7 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 77.4,
+      "percentile_cpu": 77.9,
       "percentile_efficiency": 79.7,
       "percentile_cpu_180d": 20.0,
       "percentile_memory_180d": 88.8,
@@ -22690,7 +22613,7 @@
           "cpu_hours_measured_pct": 38.8,
           "memory_measured_pct": 78.49
         },
-        "percentile": 47.4
+        "percentile": 48.1
       },
       "average_queue_wait_seconds": 63.9,
       "median_queue_wait_seconds": 1.0,
@@ -22865,8 +22788,8 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 13.7,
-      "percentile_efficiency": 10.1,
+      "percentile_cpu": 14.2,
+      "percentile_efficiency": 10.6,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -22945,10 +22868,10 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 11.9,
-      "percentile_efficiency": 9.3,
+      "percentile_cpu": 12.4,
+      "percentile_efficiency": 9.7,
       "percentile_cpu_180d": 10.3,
-      "percentile_memory_180d": 25.7,
+      "percentile_memory_180d": 26.3,
       "trends_30d": [
         {
           "d": "2026-11-23",
@@ -23281,87 +23204,81 @@
       "public_user_id": "usr_1fe927bd691f",
       "display_pseudonym": "Crimson Aster",
       "is_benchmark": false,
-      "total_jobs": 542989,
-      "completed_jobs": 529308,
-      "failed_jobs": 13681,
-      "cpu_hours": 854483.819,
-      "memory_gb_hours": 17383415.836,
+      "total_jobs": 545123,
+      "completed_jobs": 531564,
+      "failed_jobs": 13559,
+      "cpu_hours": 863914.591,
+      "memory_gb_hours": 17680032.716,
       "gpu_hours": 0.0,
-      "walltime_hours": 70942.588,
-      "estimated_cost_dkk": 284027.14,
-      "underutilized_cost_dkk": 104119.74,
-      "cpu_efficiency": 0.15334,
-      "memory_efficiency": 0.098115,
-      "overall_efficiency": 0.125727,
-      "cpu_efficiency_180d": 0.139787,
-      "memory_efficiency_180d": 0.125648,
-      "overall_efficiency_180d": 0.132717,
-      "leaf_index": 13,
+      "walltime_hours": 71671.203,
+      "estimated_cost_dkk": 288865.45,
+      "underutilized_cost_dkk": 107460.92,
+      "cpu_efficiency": 0.161566,
+      "memory_efficiency": 0.101357,
+      "overall_efficiency": 0.131462,
+      "cpu_efficiency_180d": 0.151164,
+      "memory_efficiency_180d": 0.129133,
+      "overall_efficiency_180d": 0.140149,
+      "leaf_index": 14,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.1533,
+          "value": 0.1616,
           "weight": 0.6,
-          "contribution": 0.092
+          "contribution": 0.0969
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.0981,
+          "value": 0.1014,
           "weight": 0.4,
-          "contribution": 0.0392
+          "contribution": 0.0405
         }
       ],
       "leaf": {
         "version": "2.0",
         "window_days": 180,
-        "leaf_index": 13,
+        "leaf_index": 14,
         "leaf_index_components": [
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1398,
+            "value": 0.1512,
             "weight": 0.6,
-            "contribution": 0.0839
+            "contribution": 0.0907
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1256,
+            "value": 0.1291,
             "weight": 0.4,
-            "contribution": 0.0503
+            "contribution": 0.0517
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 68488,
-          "jobs_excluded": 760,
-          "jobs_measured_pct": 98.9,
-          "cpu_hours_measured_pct": 50.76,
-          "memory_measured_pct": 17.23
+          "jobs_measured": 70701,
+          "jobs_excluded": 681,
+          "jobs_measured_pct": 99.05,
+          "cpu_hours_measured_pct": 51.27,
+          "memory_measured_pct": 18.34
         },
-        "percentile": 50.0
+        "percentile": 53.2
       },
-      "average_queue_wait_seconds": 1495.7,
+      "average_queue_wait_seconds": 1521.8,
       "median_queue_wait_seconds": 1.0,
-      "last_active": "2026-12-20",
-      "active_days": 391,
+      "last_active": "2026-12-21",
+      "active_days": 392,
       "software_count": 0,
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 41.6,
-      "percentile_efficiency": 46.7,
-      "percentile_cpu_180d": 40.6,
+      "percentile_cpu": 44.2,
+      "percentile_efficiency": 50.2,
+      "percentile_cpu_180d": 44.5,
       "percentile_memory_180d": 73.0,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.3995,
-          "m": 0.4192,
-          "k": 1154.77
-        },
         {
           "d": "2026-11-21",
           "c": 0.5696,
@@ -23532,15 +23449,21 @@
         },
         {
           "d": "2026-12-19",
-          "c": 0.6263,
+          "c": 0.6584,
           "m": 0.3316,
-          "k": 6395.39
+          "k": 5821.71
         },
         {
           "d": "2026-12-20",
-          "c": 0.3864,
-          "m": 0.3266,
-          "k": 204.76
+          "c": 0.5011,
+          "m": 0.2367,
+          "k": 5437.53
+        },
+        {
+          "d": "2026-12-21",
+          "c": 0.2067,
+          "m": 0.298,
+          "k": 179.21
         }
       ]
     },
@@ -23619,16 +23542,10 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 50.9,
-      "percentile_efficiency": 49.3,
+      "percentile_efficiency": 48.9,
       "percentile_cpu_180d": 56.1,
       "percentile_memory_180d": 59.9,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.1401,
-          "m": 0.3132,
-          "k": 0.59
-        },
         {
           "d": "2026-12-16",
           "c": 0.0185,
@@ -23753,9 +23670,9 @@
       "cpu_efficiency": 0.147555,
       "memory_efficiency": 0.001201,
       "overall_efficiency": 0.074378,
-      "cpu_efficiency_180d": 0.116949,
-      "memory_efficiency_180d": 0.000653,
-      "overall_efficiency_180d": 0.058801,
+      "cpu_efficiency_180d": 0.112602,
+      "memory_efficiency_180d": 0.000657,
+      "overall_efficiency_180d": 0.056629,
       "leaf_index": 9,
       "leaf_index_components": [
         {
@@ -23781,9 +23698,9 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1169,
+            "value": 0.1126,
             "weight": 0.6,
-            "contribution": 0.0702
+            "contribution": 0.0676
           },
           {
             "id": "memory",
@@ -23795,11 +23712,11 @@
         ],
         "confidence": "very_low",
         "measurement_coverage": {
-          "jobs_measured": 496,
+          "jobs_measured": 493,
           "jobs_excluded": 195,
-          "jobs_measured_pct": 71.78,
-          "cpu_hours_measured_pct": 2.42,
-          "memory_measured_pct": 0.0
+          "jobs_measured_pct": 71.66,
+          "cpu_hours_measured_pct": 1.97,
+          "memory_measured_pct": 0.01
         },
         "percentile": 24.4
       },
@@ -23813,7 +23730,7 @@
       "favorite_software": null,
       "percentile_cpu": 40.3,
       "percentile_efficiency": 27.8,
-      "percentile_cpu_180d": 33.5,
+      "percentile_cpu_180d": 32.3,
       "percentile_memory_180d": 2.6,
       "trends_30d": []
     },
@@ -23894,7 +23811,7 @@
       "percentile_cpu": 93.4,
       "percentile_efficiency": 81.1,
       "percentile_cpu_180d": 95.5,
-      "percentile_memory_180d": 20.4,
+      "percentile_memory_180d": 21.1,
       "trends_30d": []
     },
     {
@@ -24024,7 +23941,7 @@
       "percentile_cpu": 100.0,
       "percentile_efficiency": 95.2,
       "percentile_cpu_180d": 99.4,
-      "percentile_memory_180d": 24.3,
+      "percentile_memory_180d": 25.0,
       "trends_30d": []
     },
     {
@@ -24683,26 +24600,26 @@
       "display_pseudonym": "Steel Quartz",
       "is_benchmark": false,
       "total_jobs": 171262,
-      "completed_jobs": 113072,
-      "failed_jobs": 58190,
-      "cpu_hours": 275864.521,
-      "memory_gb_hours": 1148111.765,
+      "completed_jobs": 113097,
+      "failed_jobs": 58165,
+      "cpu_hours": 291694.561,
+      "memory_gb_hours": 1271783.953,
       "gpu_hours": 0.0,
-      "walltime_hours": 51139.914,
-      "estimated_cost_dkk": 22540.33,
-      "underutilized_cost_dkk": 9827.75,
-      "cpu_efficiency": 0.142144,
-      "memory_efficiency": 0.033406,
-      "overall_efficiency": 0.087775,
-      "cpu_efficiency_180d": 0.172446,
-      "memory_efficiency_180d": 0.043758,
-      "overall_efficiency_180d": 0.108102,
+      "walltime_hours": 52129.291,
+      "estimated_cost_dkk": 24550.0,
+      "underutilized_cost_dkk": 11272.08,
+      "cpu_efficiency": 0.14222,
+      "memory_efficiency": 0.033401,
+      "overall_efficiency": 0.087811,
+      "cpu_efficiency_180d": 0.172543,
+      "memory_efficiency_180d": 0.043749,
+      "overall_efficiency_180d": 0.108146,
       "leaf_index": 10,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.1421,
+          "value": 0.1422,
           "weight": 0.6,
           "contribution": 0.0853
         },
@@ -24722,14 +24639,14 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1724,
+            "value": 0.1725,
             "weight": 0.6,
             "contribution": 0.1035
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0438,
+            "value": 0.0437,
             "weight": 0.4,
             "contribution": 0.0175
           }
@@ -24739,30 +24656,24 @@
           "jobs_measured": 122319,
           "jobs_excluded": 57,
           "jobs_measured_pct": 99.95,
-          "cpu_hours_measured_pct": 53.73,
-          "memory_measured_pct": 0.7
+          "cpu_hours_measured_pct": 52.26,
+          "memory_measured_pct": 0.61
         },
-        "percentile": 47.4
+        "percentile": 48.1
       },
       "average_queue_wait_seconds": 7669.1,
       "median_queue_wait_seconds": 3611.0,
-      "last_active": "2026-12-19",
-      "active_days": 234,
+      "last_active": "2026-12-21",
+      "active_days": 236,
       "software_count": 0,
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 38.1,
       "percentile_efficiency": 32.2,
-      "percentile_cpu_180d": 50.3,
-      "percentile_memory_180d": 42.1,
+      "percentile_cpu_180d": 51.0,
+      "percentile_memory_180d": 42.8,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.4668,
-          "m": 0.0573,
-          "k": 47.6
-        },
         {
           "d": "2026-11-24",
           "c": 0.4916,
@@ -24861,9 +24772,21 @@
         },
         {
           "d": "2026-12-19",
-          "c": 0.0165,
+          "c": 0.3965,
           "m": 0.0003,
-          "k": 820.69
+          "k": 5.39
+        },
+        {
+          "d": "2026-12-20",
+          "c": 0.2309,
+          "m": 0.0006,
+          "k": 2497.64
+        },
+        {
+          "d": "2026-12-21",
+          "c": 0.4749,
+          "m": 0.0006,
+          "k": 327.33
         }
       ]
     },
@@ -25159,7 +25082,7 @@
       "percentile_cpu": 32.3,
       "percentile_efficiency": 23.8,
       "percentile_cpu_180d": 29.7,
-      "percentile_memory_180d": 27.6,
+      "percentile_memory_180d": 28.3,
       "trends_30d": []
     },
     {
@@ -25276,7 +25199,7 @@
           "cpu_hours_measured_pct": 39.04,
           "memory_measured_pct": 22.5
         },
-        "percentile": 73.7
+        "percentile": 74.4
       },
       "average_queue_wait_seconds": 35521.0,
       "median_queue_wait_seconds": 1457.0,
@@ -25286,10 +25209,10 @@
       "recommendation_count": 1,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 66.8,
-      "percentile_efficiency": 66.1,
-      "percentile_cpu_180d": 76.1,
-      "percentile_memory_180d": 61.8,
+      "percentile_cpu": 65.9,
+      "percentile_efficiency": 66.5,
+      "percentile_cpu_180d": 75.5,
+      "percentile_memory_180d": 62.5,
       "trends_30d": []
     },
     {
@@ -25352,7 +25275,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 61.9,
-      "percentile_efficiency": 50.2,
+      "percentile_efficiency": 49.8,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -25776,12 +25699,12 @@
         "confidence": "low",
         "measurement_coverage": {
           "jobs_measured": 278,
-          "jobs_excluded": 17,
-          "jobs_measured_pct": 94.24,
+          "jobs_excluded": 7,
+          "jobs_measured_pct": 97.54,
           "cpu_hours_measured_pct": 27.91,
           "memory_measured_pct": 0.62
         },
-        "percentile": 68.6
+        "percentile": 67.9
       },
       "average_queue_wait_seconds": 9031.5,
       "median_queue_wait_seconds": 7904.0,
@@ -25792,7 +25715,7 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 57.1,
-      "percentile_efficiency": 63.9,
+      "percentile_efficiency": 64.3,
       "percentile_cpu_180d": 60.0,
       "percentile_memory_180d": 82.9,
       "trends_30d": []
@@ -25861,7 +25784,7 @@
           "cpu_hours_measured_pct": 7.46,
           "memory_measured_pct": 23.73
         },
-        "percentile": 68.6
+        "percentile": 67.9
       },
       "average_queue_wait_seconds": 520.6,
       "median_queue_wait_seconds": 1.0,
@@ -25872,9 +25795,9 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 27.0,
-      "percentile_efficiency": 47.6,
-      "percentile_cpu_180d": 38.1,
-      "percentile_memory_180d": 91.4,
+      "percentile_efficiency": 47.1,
+      "percentile_cpu_180d": 37.4,
+      "percentile_memory_180d": 90.8,
       "trends_30d": [
         {
           "d": "2026-11-22",
@@ -25998,7 +25921,7 @@
           "cpu_hours_measured_pct": 51.16,
           "memory_measured_pct": 1.03
         },
-        "percentile": 36.5
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 1101.6,
       "median_queue_wait_seconds": 3.0,
@@ -26011,7 +25934,7 @@
       "percentile_cpu": 46.0,
       "percentile_efficiency": 31.7,
       "percentile_cpu_180d": 48.4,
-      "percentile_memory_180d": 13.2,
+      "percentile_memory_180d": 13.8,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -26123,9 +26046,9 @@
       "cpu_efficiency": 0.425871,
       "memory_efficiency": 0.058635,
       "overall_efficiency": 0.242253,
-      "cpu_efficiency_180d": 0.4353,
-      "memory_efficiency_180d": 0.054763,
-      "overall_efficiency_180d": 0.245032,
+      "cpu_efficiency_180d": 0.435299,
+      "memory_efficiency_180d": 0.054618,
+      "overall_efficiency_180d": 0.244958,
       "leaf_index": 28,
       "leaf_index_components": [
         {
@@ -26158,20 +26081,20 @@
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0548,
+            "value": 0.0546,
             "weight": 0.4,
-            "contribution": 0.0219
+            "contribution": 0.0218
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 50402,
-          "jobs_excluded": 303,
+          "jobs_measured": 50384,
+          "jobs_excluded": 302,
           "jobs_measured_pct": 99.4,
-          "cpu_hours_measured_pct": 76.8,
-          "memory_measured_pct": 1.78
+          "cpu_hours_measured_pct": 76.81,
+          "memory_measured_pct": 1.76
         },
-        "percentile": 78.2
+        "percentile": 77.6
       },
       "average_queue_wait_seconds": 107786.7,
       "median_queue_wait_seconds": 24156.0,
@@ -26186,12 +26109,6 @@
       "percentile_cpu_180d": 83.9,
       "percentile_memory_180d": 50.7,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.9931,
-          "m": 0.0164,
-          "k": 1131.08
-        },
         {
           "d": "2026-11-21",
           "c": 0.9767,
@@ -26491,14 +26408,8 @@
       "percentile_cpu": 36.3,
       "percentile_efficiency": 36.6,
       "percentile_cpu_180d": 7.7,
-      "percentile_memory_180d": 28.3,
+      "percentile_memory_180d": 28.9,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.0173,
-          "m": 0.0294,
-          "k": 23.97
-        },
         {
           "d": "2026-11-26",
           "c": 0.0052,
@@ -26621,9 +26532,9 @@
       "cpu_efficiency": 0.089215,
       "memory_efficiency": 0.114532,
       "overall_efficiency": 0.101874,
-      "cpu_efficiency_180d": 0.063993,
-      "memory_efficiency_180d": 0.134161,
-      "overall_efficiency_180d": 0.099077,
+      "cpu_efficiency_180d": 0.064005,
+      "memory_efficiency_180d": 0.134195,
+      "overall_efficiency_180d": 0.0991,
       "leaf_index": 10,
       "leaf_index_components": [
         {
@@ -26663,11 +26574,11 @@
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 3627,
+          "jobs_measured": 3625,
           "jobs_excluded": 10,
-          "jobs_measured_pct": 99.73,
+          "jobs_measured_pct": 99.72,
           "cpu_hours_measured_pct": 23.19,
-          "memory_measured_pct": 8.71
+          "memory_measured_pct": 8.72
         },
         "percentile": 31.4
       },
@@ -26684,12 +26595,6 @@
       "percentile_cpu_180d": 16.8,
       "percentile_memory_180d": 74.3,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.3729,
-          "m": 0.0736,
-          "k": 0.01
-        },
         {
           "d": "2026-11-21",
           "c": 0.0287,
@@ -26911,8 +26816,8 @@
       "favorite_software": null,
       "percentile_cpu": 33.2,
       "percentile_efficiency": 31.3,
-      "percentile_cpu_180d": 32.3,
-      "percentile_memory_180d": 50.0,
+      "percentile_cpu_180d": 32.9,
+      "percentile_memory_180d": 51.3,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -26993,8 +26898,8 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 67.7,
-      "percentile_efficiency": 63.0,
+      "percentile_cpu": 67.3,
+      "percentile_efficiency": 63.4,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -27460,9 +27365,9 @@
       "cpu_efficiency": 0.32143,
       "memory_efficiency": 0.095133,
       "overall_efficiency": 0.208282,
-      "cpu_efficiency_180d": 0.324523,
-      "memory_efficiency_180d": 0.086088,
-      "overall_efficiency_180d": 0.205306,
+      "cpu_efficiency_180d": 0.324423,
+      "memory_efficiency_180d": 0.086024,
+      "overall_efficiency_180d": 0.205224,
       "leaf_index": 23,
       "leaf_index_components": [
         {
@@ -27488,27 +27393,27 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.3245,
+            "value": 0.3244,
             "weight": 0.6,
             "contribution": 0.1947
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0861,
+            "value": 0.086,
             "weight": 0.4,
             "contribution": 0.0344
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
-          "jobs_measured": 24995,
+          "jobs_measured": 24971,
           "jobs_excluded": 308,
           "jobs_measured_pct": 98.78,
           "cpu_hours_measured_pct": 56.16,
-          "memory_measured_pct": 15.55
+          "memory_measured_pct": 15.52
         },
-        "percentile": 71.8
+        "percentile": 72.4
       },
       "average_queue_wait_seconds": 2546.4,
       "median_queue_wait_seconds": 12.0,
@@ -27519,16 +27424,10 @@
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
       "percentile_cpu": 72.6,
-      "percentile_efficiency": 65.6,
+      "percentile_efficiency": 66.1,
       "percentile_cpu_180d": 74.2,
       "percentile_memory_180d": 63.8,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.2652,
-          "m": 0.0396,
-          "k": 3.16
-        },
         {
           "d": "2026-11-21",
           "c": 0.2843,
@@ -27636,11 +27535,11 @@
       "total_jobs": 1061,
       "completed_jobs": 988,
       "failed_jobs": 73,
-      "cpu_hours": 94414.539,
-      "memory_gb_hours": 1324077.006,
+      "cpu_hours": 95566.632,
+      "memory_gb_hours": 1336077.978,
       "gpu_hours": 0.0,
-      "walltime_hours": 4362.456,
-      "estimated_cost_dkk": 21725.12,
+      "walltime_hours": 4386.458,
+      "estimated_cost_dkk": 21920.14,
       "underutilized_cost_dkk": 4834.62,
       "cpu_efficiency": 0.854136,
       "memory_efficiency": 0.028739,
@@ -27690,14 +27589,14 @@
           "jobs_measured": 883,
           "jobs_excluded": 4,
           "jobs_measured_pct": 99.55,
-          "cpu_hours_measured_pct": 17.36,
-          "memory_measured_pct": 0.44
+          "cpu_hours_measured_pct": 16.27,
+          "memory_measured_pct": 0.42
         },
         "percentile": 98.7
       },
       "average_queue_wait_seconds": 37911.8,
       "median_queue_wait_seconds": 34243.0,
-      "last_active": "2026-12-19",
+      "last_active": "2026-12-20",
       "active_days": 93,
       "software_count": 0,
       "recommendation_count": 1,
@@ -27769,10 +27668,10 @@
           "k": 0.01
         },
         {
-          "d": "2026-12-19",
+          "d": "2026-12-20",
           "c": 0.0,
           "m": null,
-          "k": 228.48
+          "k": 423.5
         }
       ]
     },
@@ -27853,7 +27752,7 @@
       "percentile_cpu": 24.3,
       "percentile_efficiency": 18.5,
       "percentile_cpu_180d": 20.6,
-      "percentile_memory_180d": 30.9,
+      "percentile_memory_180d": 31.6,
       "trends_30d": []
     },
     {
@@ -27935,12 +27834,6 @@
       "percentile_cpu_180d": 93.5,
       "percentile_memory_180d": 78.3,
       "trends_30d": [
-        {
-          "d": "2026-11-20",
-          "c": 0.1866,
-          "m": 0.0303,
-          "k": 19.1
-        },
         {
           "d": "2026-11-21",
           "c": 0.7597,
@@ -28037,7 +27930,7 @@
           "cpu_hours_measured_pct": 18.79,
           "memory_measured_pct": 47.58
         },
-        "percentile": 36.5
+        "percentile": 37.2
       },
       "average_queue_wait_seconds": 27.6,
       "median_queue_wait_seconds": 0.0,
@@ -28049,8 +27942,8 @@
       "favorite_software": null,
       "percentile_cpu": 35.8,
       "percentile_efficiency": 34.8,
-      "percentile_cpu_180d": 37.4,
-      "percentile_memory_180d": 47.4,
+      "percentile_cpu_180d": 36.8,
+      "percentile_memory_180d": 48.0,
       "trends_30d": []
     },
     {
@@ -28312,7 +28205,7 @@
           "cpu_hours_measured_pct": 12.14,
           "memory_measured_pct": 17.27
         },
-        "percentile": 43.6
+        "percentile": 44.2
       },
       "average_queue_wait_seconds": 65584.1,
       "median_queue_wait_seconds": 5795.0,
@@ -28322,10 +28215,10 @@
       "recommendation_count": 2,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 44.2,
+      "percentile_cpu": 43.8,
       "percentile_efficiency": 39.2,
-      "percentile_cpu_180d": 47.1,
-      "percentile_memory_180d": 43.4,
+      "percentile_cpu_180d": 47.7,
+      "percentile_memory_180d": 44.1,
       "trends_30d": []
     },
     {
@@ -28472,7 +28365,7 @@
           "cpu_hours_measured_pct": 51.82,
           "memory_measured_pct": 1.02
         },
-        "percentile": 47.4
+        "percentile": 48.1
       },
       "average_queue_wait_seconds": 587.6,
       "median_queue_wait_seconds": 1.0,
@@ -28485,7 +28378,7 @@
       "percentile_cpu": 56.2,
       "percentile_efficiency": 41.0,
       "percentile_cpu_180d": 60.6,
-      "percentile_memory_180d": 11.8,
+      "percentile_memory_180d": 12.5,
       "trends_30d": [
         {
           "d": "2026-11-26",
@@ -28758,8 +28651,8 @@
       "recommendation_count": 0,
       "favorite_partition": "cpuqueue",
       "favorite_software": null,
-      "percentile_cpu": 69.0,
-      "percentile_efficiency": 65.2,
+      "percentile_cpu": 68.6,
+      "percentile_efficiency": 65.6,
       "percentile_cpu_180d": null,
       "percentile_memory_180d": null,
       "trends_30d": []
@@ -29065,7 +28958,7 @@
       "percentile_cpu": 35.0,
       "percentile_efficiency": 25.6,
       "percentile_cpu_180d": 36.1,
-      "percentile_memory_180d": 15.1,
+      "percentile_memory_180d": 15.8,
       "trends_30d": [
         {
           "d": "2026-11-28",
@@ -29183,34 +29076,34 @@
       "display_pseudonym": "Cluster Average",
       "is_benchmark": true,
       "benchmark_size": 356,
-      "total_jobs": 68070,
-      "completed_jobs": 63975,
-      "failed_jobs": 4096,
-      "cpu_hours": 86460.92,
-      "memory_gb_hours": 858237.636,
-      "gpu_hours": 68.953,
-      "walltime_hours": 9948.359,
-      "estimated_cost_dkk": 16055.89,
-      "underutilized_cost_dkk": 3067.03,
-      "cpu_efficiency": 0.234425,
-      "memory_efficiency": 0.117832,
-      "overall_efficiency": 0.175432,
-      "cpu_efficiency_180d": 0.241517,
-      "memory_efficiency_180d": 0.105419,
-      "overall_efficiency_180d": 0.173468,
+      "total_jobs": 68191,
+      "completed_jobs": 64067,
+      "failed_jobs": 4125,
+      "cpu_hours": 86547.181,
+      "memory_gb_hours": 859558.698,
+      "gpu_hours": 68.954,
+      "walltime_hours": 9955.451,
+      "estimated_cost_dkk": 16077.49,
+      "underutilized_cost_dkk": 3080.82,
+      "cpu_efficiency": 0.234305,
+      "memory_efficiency": 0.117698,
+      "overall_efficiency": 0.175306,
+      "cpu_efficiency_180d": 0.240866,
+      "memory_efficiency_180d": 0.10522,
+      "overall_efficiency_180d": 0.173043,
       "leaf_index": 19,
       "leaf_index_components": [
         {
           "id": "cpu",
           "label": "CPU efficiency",
-          "value": 0.2344,
+          "value": 0.2343,
           "weight": 0.6,
-          "contribution": 0.1407
+          "contribution": 0.1406
         },
         {
           "id": "memory",
           "label": "Memory efficiency",
-          "value": 0.1178,
+          "value": 0.1177,
           "weight": 0.4,
           "contribution": 0.0471
         }
@@ -29223,30 +29116,30 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.2415,
+            "value": 0.2409,
             "weight": 0.6,
-            "contribution": 0.1449
+            "contribution": 0.1445
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.1054,
+            "value": 0.1052,
             "weight": 0.4,
-            "contribution": 0.0422
+            "contribution": 0.0421
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
           "jobs_measured": null,
           "jobs_excluded": null,
-          "jobs_measured_pct": 90.86,
-          "cpu_hours_measured_pct": 34.47,
-          "memory_measured_pct": 14.64
+          "jobs_measured_pct": 90.88,
+          "cpu_hours_measured_pct": 34.46,
+          "memory_measured_pct": 14.57
         },
         "percentile": 64.7
       },
-      "average_queue_wait_seconds": 8025.6,
-      "median_queue_wait_seconds": 1741.5,
+      "average_queue_wait_seconds": 7990.2,
+      "median_queue_wait_seconds": 1740.6,
       "last_active": null,
       "active_days": 66,
       "software_count": 0,
@@ -29275,10 +29168,10 @@
       "underutilized_cost_dkk": 3.62,
       "cpu_efficiency": 0.178424,
       "memory_efficiency": 0.060375,
-      "overall_efficiency": 0.131406,
-      "cpu_efficiency_180d": 0.1724,
-      "memory_efficiency_180d": 0.05475,
-      "overall_efficiency_180d": 0.113575,
+      "overall_efficiency": 0.131462,
+      "cpu_efficiency_180d": 0.1716,
+      "memory_efficiency_180d": 0.05415,
+      "overall_efficiency_180d": 0.112875,
       "leaf_index": 13,
       "leaf_index_components": [
         {
@@ -29299,29 +29192,29 @@
       "leaf": {
         "version": "2.0",
         "window_days": 180,
-        "leaf_index": 13,
+        "leaf_index": 12,
         "leaf_index_components": [
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.1724,
+            "value": 0.1716,
             "weight": 0.6,
-            "contribution": 0.1034
+            "contribution": 0.103
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.0548,
+            "value": 0.0541,
             "weight": 0.4,
-            "contribution": 0.0219
+            "contribution": 0.0217
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
           "jobs_measured": null,
           "jobs_excluded": null,
-          "jobs_measured_pct": 99.24,
-          "cpu_hours_measured_pct": 29.51,
+          "jobs_measured_pct": 99.23,
+          "cpu_hours_measured_pct": 29.61,
           "memory_measured_pct": 4.68
         },
         "percentile": 50.0
@@ -29348,18 +29241,18 @@
       "total_jobs": 77006,
       "completed_jobs": 68885,
       "failed_jobs": 8122,
-      "cpu_hours": 242808.486,
-      "memory_gb_hours": 2885776.761,
+      "cpu_hours": 242885.292,
+      "memory_gb_hours": 2886576.826,
       "gpu_hours": 29.355,
-      "walltime_hours": 32737.811,
-      "estimated_cost_dkk": 50845.12,
+      "walltime_hours": 32739.411,
+      "estimated_cost_dkk": 50858.12,
       "underutilized_cost_dkk": 10723.27,
       "cpu_efficiency": 0.631868,
       "memory_efficiency": 0.25197,
       "overall_efficiency": 0.45033,
-      "cpu_efficiency_180d": 0.75222,
-      "memory_efficiency_180d": 0.215721,
-      "overall_efficiency_180d": 0.48397,
+      "cpu_efficiency_180d": 0.752733,
+      "memory_efficiency_180d": 0.215764,
+      "overall_efficiency_180d": 0.484248,
       "leaf_index": 48,
       "leaf_index_components": [
         {
@@ -29385,14 +29278,14 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.7522,
+            "value": 0.7527,
             "weight": 0.6,
-            "contribution": 0.4513
+            "contribution": 0.4516
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.2157,
+            "value": 0.2158,
             "weight": 0.4,
             "contribution": 0.0863
           }
@@ -29401,9 +29294,9 @@
         "measurement_coverage": {
           "jobs_measured": null,
           "jobs_excluded": null,
-          "jobs_measured_pct": 90.66,
-          "cpu_hours_measured_pct": 58.01,
-          "memory_measured_pct": 16.67
+          "jobs_measured_pct": 90.65,
+          "cpu_hours_measured_pct": 57.95,
+          "memory_measured_pct": 16.66
         },
         "percentile": 95.5
       },
@@ -29427,20 +29320,20 @@
       "is_benchmark": true,
       "benchmark_size": 39,
       "total_jobs": 70966,
-      "completed_jobs": 63535,
+      "completed_jobs": 63536,
       "failed_jobs": 7431,
-      "cpu_hours": 236565.77,
-      "memory_gb_hours": 2206746.126,
+      "cpu_hours": 236621.727,
+      "memory_gb_hours": 2207436.427,
       "gpu_hours": 62.734,
-      "walltime_hours": 37371.737,
-      "estimated_cost_dkk": 40258.93,
-      "underutilized_cost_dkk": 10896.14,
-      "cpu_efficiency": 0.49938,
-      "memory_efficiency": 0.205124,
-      "overall_efficiency": 0.356088,
-      "cpu_efficiency_180d": 0.551059,
-      "memory_efficiency_180d": 0.208653,
-      "overall_efficiency_180d": 0.379856,
+      "walltime_hours": 37375.797,
+      "estimated_cost_dkk": 40270.17,
+      "underutilized_cost_dkk": 10895.27,
+      "cpu_efficiency": 0.499379,
+      "memory_efficiency": 0.205123,
+      "overall_efficiency": 0.356087,
+      "cpu_efficiency_180d": 0.5486,
+      "memory_efficiency_180d": 0.208976,
+      "overall_efficiency_180d": 0.378788,
       "leaf_index": 38,
       "leaf_index_components": [
         {
@@ -29466,25 +29359,25 @@
           {
             "id": "cpu",
             "label": "CPU efficiency",
-            "value": 0.5511,
+            "value": 0.5486,
             "weight": 0.6,
-            "contribution": 0.3306
+            "contribution": 0.3292
           },
           {
             "id": "memory",
             "label": "Memory efficiency",
-            "value": 0.2087,
+            "value": 0.209,
             "weight": 0.4,
-            "contribution": 0.0835
+            "contribution": 0.0836
           }
         ],
         "confidence": "low",
         "measurement_coverage": {
           "jobs_measured": null,
           "jobs_excluded": null,
-          "jobs_measured_pct": 92.22,
-          "cpu_hours_measured_pct": 54.73,
-          "memory_measured_pct": 20.15
+          "jobs_measured_pct": 92.18,
+          "cpu_hours_measured_pct": 54.63,
+          "memory_measured_pct": 20.11
         },
         "percentile": 91.0
       },
